@@ -1,27 +1,17 @@
  **Necmettin Erbakan Üniversitesi Diş Hekimliği Dergisi Necmettin Erbakan University Dental Journal (NEUDentJ) DOI: 10.51122/neudentj.2021.24**
 Pulpa Kalsifikasyonlari Prevelansinin Radyolojik Olarak
 Değerlendirilmesi
-Radiological Evaluation of The Prevalence of Pulp Calcifications **Ali ALTINDAĞ\* o Ibrahim Burak YÜKSEL\* ®**
-aaltindag@erbakan.edu.tr dtburakyuksel@gmail.com **ÖZ** **Amaç:** Bu çalışmada panoramik görüntülerde dişlerin farklı özelliklerine göre pulpa kalsifikasyonlari arasındaki ilişki ve pulpa kal- sifikasyonlarının sıklığının belirlenmesi amaçlanmaktadır.
+Radiological Evaluation of The Prevalence of Pulp Calcifications **Ali ALTINDAĞ\* o Ibrahim Burak YÜKSEL\* ®** aaltindag@erbakan.edu.tr dtburakyuksel@gmail.com **ÖZ** **Amaç:** Bu çalışmada panoramik görüntülerde dişlerin farklı özelliklerine göre pulpa kalsifikasyonlari arasındaki ilişki ve pulpa kal- sifikasyonlarının sıklığının belirlenmesi amaçlanmaktadır.
 **Gereç ve Yöntem:** Necmettin Erbakan Üniversitesi Diş Hekimliği
 Fakültesi Ağız Diş Çene Radyolojisi Bölümüne Ocak 2020-Eylül 2021 tarihleri arasında başvuran 178 hastanın panoramik görüntüleri çalışmada kullanılmıştır. Dişler diş kuronunun durumuna göre (restorasyonlu, restorasyonlu ve çürüklü, \"çürüklü\", sağlıklı), dişin yer aldığı arkın tarafına göre (sağ, sol) ve dişin bulunduğu çeneye göre (alt, üst) olarak gruplandırılarak pulpa kalsifikasyonunun varlığı değerlendirilmiştir. Elde edilen veriler betimsel istatis­tikler ve
 Ki-kare testleri kullanılarak analiz edilmiştir(p\<0,05).
 **Bulgular:** 660 sağlam dişin 212sinde (%32,2), 210 çürüklü dişin 90ında (%42,8), 432 dolgulu dişin 218inde (%50,5) ve 84 dolgulu ve çürüklü dişin 44ünde (%52,4) pulpa kalsifikasyonu görülmüştür. Pulpa kalsifikasyonlarının görülmesinde çeneler ve yaş grupları arasında anlamlı bir fark mevcutken cinsiyet ve arkın tarafları arasında anlamlı bir fark gözlenmemiştir.
 **Sonuç:** Pulpa kalsifikasyonu incelenen popülasyonda %64,6 oranında, en çok dolgulu dişlerde, en az ise dolgulu ve çürüklü dişlerde izlenmiştir.
 **Anahtar Kelimeler:** Panoramik radyografi, Pulpa kalsifikasyonlari,
-Pulpa taşı **Geliş:** 03.11.2021 **Kabul:** 16.12.2021 **Yayın:** 29.12.2021 **
-## **Abstract**
-
-** **Aim:** İn this study, it is aimed to determine the relationship between pulp calcifications and the frequency of pulp calcifications ac­cording to the different characteristics of the teeth in panoramic images.
-**
-## **Materials and Methods**
-
-:** Panoramic images of 178 patients who applied to Necmettin Erbakan University Faculty of Dentistry De­partment of Oral and Maxillofacial Radiology between January 2020 and September 2021 were used in the study. The presence of pulp calcification was evaluated by grouping the teeth according to the status of the dental crown (restorated, restored and carious, carious, healthy), according to the side of the arch where the tooth is located (right, left) and according to the jaw in which the tooth is located (lower, upper). Data were analyzed using descriptive statistics and Chi-square tests (p\<0.05).
+Pulpa taşı **Geliş:** 03.11.2021 **Kabul:** 16.12.2021 **Yayın:** 29.12.2021 ** ** **Aim:** İn this study, it is aimed to determine the relationship between pulp calcifications and the frequency of pulp calcifications ac­cording to the different characteristics of the teeth in panoramic images.
+** :** Panoramic images of 178 patients who applied to Necmettin Erbakan University Faculty of Dentistry De­partment of Oral and Maxillofacial Radiology between January 2020 and September 2021 were used in the study. The presence of pulp calcification was evaluated by grouping the teeth according to the status of the dental crown (restorated, restored and carious, carious, healthy), according to the side of the arch where the tooth is located (right, left) and according to the jaw in which the tooth is located (lower, upper). Data were analyzed using descriptive statistics and Chi-square tests (p\<0.05).
 **Results:** Pulp calcification was observed in 212 (32.2%) of 660 healthy teeth, 90 (42.8%) of 210 caurius teeth, 218 (50.5%) of 432 restorated teeth and 44 ( 52.4%) of 84 restorated and caurius teeth
-While there was a significant difference between the jaws and age groups in the appearance of pulp calcifications, no significant difference was observed between gender and the sides of the arch. **
-## **Conclusions**
-
-:** Pulp calcification was observed at a rate of 64.6% in the studied population, mostly in restorated teeth and least in restorated and caurius teeth.
+While there was a significant difference between the jaws and age groups in the appearance of pulp calcifications, no significant difference was observed between gender and the sides of the arch. ** :** Pulp calcification was observed at a rate of 64.6% in the studied population, mostly in restorated teeth and least in restorated and caurius teeth.
 **Keywords:** Panoramic radiography, Pulp calcification, Pulp stone **Received:** 03.11.2021 **Accepted:** 16.12.2021 **Published:** 29.12.2021 **Atıf / Citation:** Altındağ A, Yüksel İB. Pulpa kalsifikasyonlari prevelansinin radyolojik olarak değerlendirilmesi. NEU Dent J.
 2021;3:102-7.
 \* Sorumlu Yazar / Corresponding Author 1\. Necmettin Erbakan Üniversitesi Diş Hekimliği Fakültesi Ağız, Diş ve Çene Radyolojisi AD Konya, Türkiye
@@ -38,7 +28,6 @@ Araştırma için Necmettin Erbakan Üniversitesi Diş Hekimliği Fakültesi İl
 Pulpa kalsifikasyonlarının görülme sıklığı ile cin­siyet, yaş, diş durumları ve diş konumları arası iliş­kiler ki-kare testi ve betimsel istatistikler ile değer­lendirilmiştir. Analizlerin uygulanmasında IBM
 SPSS Statistics 21.0 programı kullanılmıştır, istatistiksel önemlilik için p\<0.05 değeri kriter kabul edilmiştir.
 BULGULAR Çalışmamızda 92 erkek, 86 kadın toplam 178 hastanın 1386 molar dişi değerlenmiştir. Pulpa taşı tespit edilen hastaların yaşlarına ilişkin bazı tanım­layıcı istatistikler Tablo lde cinsiyete göre özetlen­miştir.
-
 Değerlendirilen 660 sağlam dişin 212sinde (%32,2), 210 çürüklü dişin 90ında (%42,8), 432 dolgulu di­şin 218inde (%50,5) ve 84 dolgulu ve çürüklü dişin 44ünde (%52,4) pulpa taşı ve pulpa sklerozu tespit edilmiştir (Tablo 2). Diş kuronunun çeşitli durumla­rına göre pulpa taşı varlığı istatistiksel olarak anlam­lı (p=0,001) bulunmuştur.
  *X=22,760,s.d.=6,p=0,001*
 Diş arkının sağ tarafındaki 220 dişte pulpa taşı, 54 dişte pulpa sklerozu, diş arkının sol tarafındaki 240 dişte pulpa taşı, 50 dişte pulpa sklerozu tespit edil­miştir (Tablo 3). Arkın sağ ve sol tarafları arasın­da istatiksel olarak anlamlı bir fark bulunmazken (p=0,789) alt çene ve üst çene olarak değerlendiril­diğinde üst çenede 314 dişte pulpa taşı, 30 dişte pul- pa sklerozu, alt çenede 146 dişte pulpa taşı, 74 dişte pulpa sklerozu tespit edilmiştir (Tablo 4) ve çeneler arasında istatistiksel olarak anlamlı bir fark gözlen­miştir (p=0,000).

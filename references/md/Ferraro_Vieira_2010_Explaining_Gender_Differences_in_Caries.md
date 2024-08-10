@@ -2,20 +2,13 @@ Hindawi Publishing Corporation International Journal of Dentistry
 Volume 2010, Article ID 649643, 5 pages doi:l0.1155/2010/649643
 Review Article
 Explaining Gender Differences in Caries:
-A Multifactorial Approach to a Multifactorial Disease Maria Ferraro and Alexandre R. Vieira
-*Department of Oral Biology, School of Dental Medicine, University of Pittsburgh, Pittsburgh, PA 15261, USA*
+A Multifactorial Approach to a Multifactorial Disease Maria Ferraro and Alexandre R. Vieira *Department of Oral Biology, School of Dental Medicine, University of Pittsburgh, Pittsburgh, PA 15261, USA*
 Correspondence should be addressed to Alexandre R. Vieira, <arvll@pitt.edu>u>u>u>
 Received 31 October 2009; Accepted 18 February 2010
 Academic Editor: Figen Seymen
 Copyright &copy; 2010 M. Ferraro and A. R. Vieira. This is an open access article distributed under the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.
-
 Many studies have demonstrated that caries rates are higher in women than in men. This review attempts to provide an explanation for this trend by examining each factor which contributes to caries and how the factor differs in men and women. Evidence has been provided to demonstrate that caries risk factors for women include a different salivary composition and flow rate, hormonal fluctuations, dietary habits, genetic variations, and particular social roles among their family. Systemic diseases that have been found to be associated with caries have also been found to have an association with the female gender. An extended exposure to the oral cavity or a more cariogenic oral microflora has not been proven to contribute to higher caries in women. Further research in these areas could be done in the future to explain their contribution, or lack thereof, to a higher caries rate in women.
-
 1.
-
-## **Introduction**
-
-
 Th significant impact of caries on the world's population makes the disease an important topic of understanding. The development of caries is multifactorial, depending on many interacting variables to promote its development. In particular, the presence of bacteria, a substrate for the bacteria (food/sugars), the host's oral environment, as well as the passing of time are the main contributing factors in the formation of caries. Epidemiological and clinical studies, through the use of tools such as DMFT and DMFS scores, have revealed a consistent trend in caries development, with females having higher prevalence than males \[1\]. The mechanisms underlying the reasoning for this trend can possibly be explained by an investigation of the suggested factors involved in caries development.
 2. Genetic Contributions: *AMELX*
 The underlying mechanisms of any genetic contributions to the increased prevalence of caries in females versus males can be speculated to reside in the sex chromosomes, exhibiting sex-linked modes of inheritance.
@@ -67,20 +60,11 @@ Reg stry and DNA Repository at the University of Pittsburgh School of
 Den al Medicine, the medical history and DMFT/DMFS scores of 318 subjects were examined. An association was found between asthma and those individuals with DMFT above 15 and DMFS above 50. A similar association was found between high DMFT/DMFS scores and epilepsy \[17\].
 Acc rding to our expectations, we would therefore anticipate that more women than men would report having asthma or epilepsy. Upon further inspection of those with these systemic diseases, another association was found in the prevalence of asthma, with females experiencing a higher occurrence (P = .04) \[17\].
 10.
-**
-
-## **Conclusions**
-
-
-s**
-
+** s**
 In explaining the consistent trend of caries rates being higher in females than males, all contributing factors must be con­sidered. There is no one reason for this disparity. Women's roles in their community (caretaker, meal preparation, etc.), along with other social factors, such as differing salivary flow rates and compositions, dietary habits, hormonal changes during pregnancy, and particular variants of the *AMELX* gene must all be included in the assessment of an individual woman's caries risk assessment. Substantial evidence has not been found concerning the contributions of the longer time female teeth are exposed to the oral cavity or concerning a differing microbial oral flora which might enhance the caries developing process. More research is needed to define the role of these two possible contributors more clearly in order for us to more completely understand the development of caries in women and to anticipate the disease process before it begins.
 Acknowledgments
 This work is based on a manuscript submitted by Maria Ferraro as part of the requirements of the University of Pittsburgh School of Dental
 Me icine course ORBIOL 5174 Craniofacial Genetics. Alexandre R. Vieira is supported by NIH Grant R01-DE18914.
-
-## **References**
-
 1. J. R. Lukacs and L. L. Largaespada, "Explaining sex differences in dental caries prevalence: saliva, hormones, and "life history" etiologies," *American Journal of Human Biology,* vol. 18, no. 4, pp. 54 -555, 2006.
 2. A. Patir, E Seymen, M. Yildirim, et al., "Enamel formation genes are associated with high caries experience in Turkish children," *Caries Research,* vol. 42, no. 5, pp. 394-400, 2008.
 3. K. Deeley, A. Letra, E. K. Rose, et al., "Possible association of amelogenin to high caries experience in a Guatemalan-Mayan population," *Caries Research,* vol. 42, no. 1, pp. 8-13, 2008.

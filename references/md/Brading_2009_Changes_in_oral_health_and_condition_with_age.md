@@ -5,12 +5,7 @@ Philadelphia, USA
 In recent years, there has been a dramatic shift in the overall oral health status of popu­lations in the developed world: people are living longer and retaining more natural teeth into old age. While this can be viewed as a sign of improvement, this situation brings its own problems.
 The prevalence of caries, enamel erosion and chronic periodontal disease increases with age and, for the individual, the effects of these oral diseases also accu­mulate over time. New problems arise in consequence, for example the prevalence of dentine hypersensitivity increases as roots are exposed due to increasing gingival reces­ sion. Plaque control can become more difficult with increasingly complex restorations and calculus accumulates. There are also issues relevant to social confidence: tooth colour darkens with ageing, in terms of intrinsic colour and also extrinsic tooth stain, both of which can affect perception of overall loss of whiteness. In this overall context, the role of personal oral care products and daily oral hygiene routines becomes even more important. This review examines how oral health and condition of the mouth changes with age and describes the potential for modern day toothpastes to reduce unwanted effects that occur during the ageing process.
 *Key words: Ageing, caries, erosion, gingivitis, periodontitis, gingival recession, calculus, colour, tooth sensitivity, anti-age toothpaste, dentifrice, zinc citrate, vitamin E, potassium citrate* **
-
-
-
-## **Introduction**
 The past several decades have seen a dramatic shift in dental healthcare in the developed world'. The improv­ing oral health status of populations, such as people keeping more teeth for longer, has brought impressive benefits but at the same time, has created or raised awareness of other oral and dental health problems. The focus has changed over time from the restora­tion and extraction of carious teeth, to the prevention of caries and the maintenance of periodontal health throughout life'. As dentition is kept for longer, other problems appear such as secondary caries around ex­isting fillings, root caries due to gingival recession and exposed dentine, and sometimes an increased malo- dour due to reduced salivary flow associated with the increased medication typically taken by elderly people. Existing problems such as calculus, extrinsic stain and dentine hypersensitivity may also increase to being sig­nificant issues for these patients
-
 This review examines the effect ageing has on the overall health of the mouth and describes how modern day toothpastes can aid in managing these effects during the natural ageing process.
 French Insight Study
 As well as relevant literature citations, this review also contains data that were obtained from a study con­ducted to determine the dental health status in French Consumers, related to key demographic parameters including age, gender and level of education. The study was carried out in seven locations in France, including one metropolitan, two urban and four rural communi­ties. Research International carried out the recruitment of the subjects for the study on behalf of Unilever Oral
@@ -81,12 +76,8 @@ As discussed by Addy, the adopted definition for den­tine hypersensitivity stat
 Hypersensitivity is also set to rise in the general population as caries and periodontal disease prevention results in improved oral health status and functionality of the dentition .
 Delivery of anti-ageing benefits from a Toothpaste
 As seen from all the data reviewed above, increasing age is accompanied by increase in oral problems. Oral
-Clinical Parameter
-
- **Table 3** Percentage increase in stain with age. Results from the French Insight Study
- **Table 4** Percentage increase in tooth hypersensitivity
-Clinical Parameter Age **y = 0.4154X + 4.6743**
-***Figure 1.*** Mean stain index for each age group in subjects with extrinsic stain (n=189) from the French Insight Study disease and damage is generally progressive and, over time, the effects accumulate and are exacerbated. Also, the changing anatomy due to loss of soft and hard tissue allows new problems to emerge, such as root caries and dentine hypersensitivity. At the same time, throughout developed countries at least, patient expectations of long-term oral health and aesthetics generally appear to be increasing.
+Clinical Parameter  **Table 3** Percentage increase in stain with age. Results from the French Insight Study  **Table 4** Percentage increase in tooth hypersensitivity
+Clinical Parameter Age **y = 0.4154X + 4.6743** ***Figure 1.*** Mean stain index for each age group in subjects with extrinsic stain (n=189) from the French Insight Study disease and damage is generally progressive and, over time, the effects accumulate and are exacerbated. Also, the changing anatomy due to loss of soft and hard tissue allows new problems to emerge, such as root caries and dentine hypersensitivity. At the same time, throughout developed countries at least, patient expectations of long-term oral health and aesthetics generally appear to be increasing.
 More adults than ever before are retaining more of their natural teeth for longer and the need for effective prevention practices becomes even more important.
 As discussed by Albandar and Kingman this will not only improve the level of oral health of the population but could also produce great cost savings for health providers.
 Self-performed oral hygiene through tooth brushing has long been the cornerstone of oral prevention. This mechanical approach to plaque removal is a practice now embedded in the developed world, even though it is generally practiced less frequently than the twice dailydental professional recommendation and the levels of dental plaque in populations remain relatively high. While the commonly achieved efficacy of cleaning by tooth brushing itself may not be ideal, the process has key importance as a means of deEvering topical agents to help protect and maintain the dentition.
@@ -110,10 +101,6 @@ Bringing the relevant ingredients together in a single for­mulation whilst reta
 Acknowledgements
 Dr P Hescot (Union Francaise pour la sante Bucco- dentaire) organised the clinical team for the French consumer study and PPD Pharmaco provided a Clinical Research Assistant. R. Chesters coordinated the study for Unilever Oral Care. The authors also gratefully ac­knowledge
 Monica Carlile for extremely useful discus­sions and proof reading the script.
-
-
- ##  **References**
-
   1    Toumba J. Tooth surface loss ---A challenge to oral health. J *CHn Dent 2006* 17(Spec Iss): 85-87.
   2    BanoczyJ. Dentine hypersensitivity - general practice considera­tions for successful management. *Int Dent J* 2002 52: 366.
   3    Reich E. Trends in caries and periodontal health epidemiology in Europe. *Int Dent J* 2001 51:392-398.
@@ -173,18 +160,10 @@ Uni  ed States, 1988-1994. *J Periodontal* 1999 **70:** 30-43.
 48.   Oral Health in America: A report of the Surgeon General. Department of Health and Human Service. 2000.
 49.   Joshipura KJ, Kent RK, DePaola PF. Gingival recession: intra­oral distribution and associated factors. *J Periodontal99A* 65: 864-871.
 50.   Kassab MM, Cohen RE. The etiology and prevalence of gingival recession. *J Am Dent Assoc* 2003 134: 220-225.
-
 51.  ShklarG. The effects of aging upon oral mucosa. J *Invest Dermatol* 1966 47: 115-120.
-
 52.  van der Velden U. Effect of age on the periodontium. *J Clin Periodontol* 11:281 -294.
-
 53.  Karube Y, Oguchi H, Morito, M. Observation of the Micro­structure of the Gingiva in Elderly Persons.
-
-## **Abstract**
-
-
  3356.
-
 International Association for Dental Research, Hawaii, 2004.
 54. Vandana KL, Savitha B.Thickness of gingiva in association with age, gender and dental arch location. *J Clin Periodontal*2005 32: 828-830.
 55. Napier SS, Speight PM. Natural history of potentially malignant oral lesions and conditions: an overview of the literature./ *Oral PatholMed2001* **37:** 1-10.
@@ -258,8 +237,7 @@ International Association for Dental Research, Hawaii, 2004.
 116. Philpotts CJ, Weader E, Joiner A. The measurement in *vitro of* enamel and dentine wear by toothpastes of different abrasivity.
  *Int Dent J 2\*5* 55: 183-187.
 117. Joiner A, Schwarz A, Philpotts CJ *etal.* The protective nature of pellicle towards toothpaste abrasion on enamel and dentine.
- JDe«z2<Melanie.Brading@Unilever.com>
-118. Pickles MJ, Joiner A, Weader E *et al.* Abrasion of human enamel and dentine caused by toothpastes of differing abrasivity determined using an *in situ wear* model. *Int Dent J* 2005 55:1988-193.
+ JDe«z2<Melanie.Brading@Unilever.com> 118. Pickles MJ, Joiner A, Weader E *et al.* Abrasion of human enamel and dentine caused by toothpastes of differing abrasivity determined using an *in situ wear* model. *Int Dent J* 2005 55:1988-193.
 119. Joiner A. Review of the extrinsic stain removal and enamel/ dentine abrasion by a calcium carbonate and perlite containing whitening toothpaste. *Int Dent J* 2006 56:175-180.
 120. Addy M, Hunter ML. Can tooth brushing damage your health? *Int Dent J 2\*3* 53: 177-186.
 Correspondence to: M Brading, Unilever Oral Care, Quarry Road East,

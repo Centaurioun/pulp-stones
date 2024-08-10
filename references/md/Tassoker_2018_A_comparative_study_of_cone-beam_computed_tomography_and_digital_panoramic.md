@@ -1,30 +1,13 @@
  Imaging Science in Dentistry 2018; 48: 201-12 <https://doi.Org/10.5624/isd.2018.48.3.201>
 A comparative study of cone-beam computed tomography and digital panoramic radiography for detecting pulp stones
 Melek Tassoker\* \*, Guldane Magat, Sevgi Şener * Department of Oral and Maxillofacial Radiology, Necmettin Erbakan
-University, Faculty of Dentistry, Konya, Turkey* **
-## **Abstract**
-
-** **Purpose:** The aim of this study was to compare cone-beam computed tomography (CBCT) and digital panoramic radiography (DPR) for the detection of pulp stones.
-
-**
-## **Materials and Methods**
-
-:** DPR and CBCT images of 202 patients were randomly selected from the database of our department. All teeth were evaluated in sagittal, axial, and coronal sections in CBCT images. The systemic condition of patients, the presence of pulp stones, the location of the tooth, the group of teeth, and the presence and depth of caries and restorations were recorded. The presence of pulp stones in molar teeth was compared between DPR and CBCT images.
-
+University, Faculty of Dentistry, Konya, Turkey* ** ** **Purpose:** The aim of this study was to compare cone-beam computed tomography (CBCT) and digital panoramic radiography (DPR) for the detection of pulp stones.
+** :** DPR and CBCT images of 202 patients were randomly selected from the database of our department. All teeth were evaluated in sagittal, axial, and coronal sections in CBCT images. The systemic condition of patients, the presence of pulp stones, the location of the tooth, the group of teeth, and the presence and depth of caries and restorations were recorded. The presence of pulp stones in molar teeth was compared between DPR and CBCT images.
 **Results:** Pulp stones were identified in 105 (52.0%) of the 202 subjects and in 434(7.7%) of the 5,656 teeth examined. The prevalence of pulp stones was similar between the sexes and across various tooth locations and groups of teeth (P\ .05). A positive correlation was observed between age and the number of pulp stones (p = 0.277, ***P\<*** .01). Pulp stones were found significantly more often in restored or carious teeth (P\< .001). CBCT and DPR showed a significant difference in the detection of pulp stones (P\< .001), which were seen more often on DPR than on CBCT.
-
-**
-## **Conclusions**
-
-:** DPR, as a 2D imaging system, has inherent limitations leading to the misinterpretation of pulp stones. Restored and carious teeth should be carefully examined for the presence of pulp stones.
- CBCT imaging is recom­mended for a definitive assessment in cases where there is a suspicion of a pulp stone on DPR. ***(Imaging Sci Dent 2018; 48:201-12)***
-**KEYWORDS:** Dental Pulp Calcification; Cone-Beam Computed Tomography; Radiography; Panoramic
+** :** DPR, as a 2D imaging system, has inherent limitations leading to the misinterpretation of pulp stones. Restored and carious teeth should be carefully examined for the presence of pulp stones.
+ CBCT imaging is recom­mended for a definitive assessment in cases where there is a suspicion of a pulp stone on DPR. ***(Imaging Sci Dent 2018; 48:201-12)*** **KEYWORDS:** Dental Pulp Calcification; Cone-Beam Computed Tomography; Radiography; Panoramic
 Copyright © 2018 by Korean Academy of Oral and Maxillofacial Radiology This is an Open Access article distributed under the terms of the Creative Commons Attribution Non-Commercial License (<http://creativecommons.Org/licenses/by-nc/3.0>) which permits unrestricted non-commercial use, distribution, and reproduction in any medium, provided the original work is properly cited.
 Imaging Science in Dentistry • pISSN 2233-7822 elSSN 2233-7830 sign, and radiographic method employed.' Histology­based studies have reported higher prevalence rates than radiographic studies because calcified masses smaller than 200 pm cannot be seen on radiographs. Panoramic radiography has benefits regarding the examination of all teeth at the same time with a single exposure, and it uses minimal ionizing radiation. It is an integral part of dental check-ups, and previous studies have revealed that pulp stones can be detected well on panoramic radiography, as well as on bite-wing and periapical radiography. ' How­ever, 2-dimensional (2D) radiographic techniques may tend to underreport such calcifications. CBCT is a superior 3­dimensional (3D) imaging modality that is often used in endodontic practice to overcome the limitations of 2D tech­niques. It helps to manage complex endodontic problems by facilitating the separate examination of all teeth and root canals and the localization of calcified canals. The objective of this study was to compare CBCT and digital panoramic radiography (DPR) for the detection of pulp stones and to identify any potential correlation between the presence of pulp stones and factors such as age, sex, the tooth involved, restoration, and caries.
-
-## **Materials and Methods**
-
-
 Patients
 This retrospective study was approved by the Necmettin Erbakan
 University Faculty of Dentistry Research Ethics Committee and complied with the guidelines laid out in the Declaration of Helsinki (decision
@@ -34,11 +17,8 @@ The exclusion criteria were as follows: 1) teeth with root resorption, 2) teeth 
 Image acquisition
 In all cases, DPR was performed using a panoramic unit (Morita Vera vie wepocs 3D R100-P, J Morita MFG Corp., Kyoto, Japan) at 70 kVp, 10 mA, and 10 s, according to the manufacturer's recommended protocol.
  justed using the image-processing tool of the software.
-
 Teeth were scored as having a pulp stone when a definite radiopaque mass was observed in the pulp space. The pre­sence of a pulp stone was also analyzed according to the presence of caries and restoration, the location of the tooth, the group of teeth, and the depth of restoration and caries (superficial: up to one-third of the dentin affected, medium: one-third to two-thirds of the dentin affected, deep: two- thirds to all of the dentin affected but without pulp expo­sure).
-
 For reasons related to image quality, only the DPR and CBCT images of posterior teeth (1,616 molar teeth) were compared in terms of pulp stone occurrence.
-
 Statistical analysis
 All observations and comparisons of the DPR and the CBCT imaging modalities in terms of pulp stone identifi­cation were evaluated using the Pearson chi-square test, odds ratios, and the Cohen kappa. To test intra-examiner reproducibility, 25% of the sample was re-examined in the same manner after an interval of 30 days. The relationship between age and the presence of pulp stones was deter­mined by the Spearman correlation test. All statistical anal­yses were performed using SPSS version 21.0 (IBM Corp, Armonk, NY, USA) with a significance level of 5%.
 Results
@@ -52,34 +32,20 @@ Tables 4 and 5 show the risk of the presence of these cal­cifications, both in 
 The presence of restorations and caries was associated with a higher likelihood of pulp stones by 5.33 and 9.23 times in all teeth examined, respec­tively (P\< .05). As the depth of the restoration increased, the likelihood of pulp stone presence increased (Table 4). However, pulp stones were more frequently found in teeth with superficial caries in both the mandibular and maxil­lary arches (Table 5).
 Table 6 presents the likelihood of pulp stone identifica­tion in each group of teeth in the presence of restorations and caries. Restored and maxillary canines with caries demonstrated the highest risk of occurrence of pulp stones (OR = 9.10; 15.34, respectively, P\<.05) compared with other tooth categories.
 Overall, 9.4% of the teeth (152 of 1,616) were found to have a pulp stone by both DPR and CBCT, whereas 15.9% of the teeth (252 of 1,616) had a pulp stone that was only detected by DPR. More teeth with pulp stones were found using DPR than using CBCT (P\< .05) (Table 7).
-
-## **Discussion**
-
-
 This study was performed to compare CBCT and DPR for the detection of pulp stones and to identify any poten­tial correlation between the presence of pulp stones and age, sex, the tooth involved, restoration, and caries. Pulp stones were identified in 7.7% (434 of 5,656) of the teeth examined and 52% (105 of 202) of all individuals evalu­ated. This is consistent with the findings of Patil et al., who used CBCT and reported a prevalence of 50.93%, and
 Location
 Right maxilla
 Left maxilla 205
-
-
 Teeth without pulp stone (WtPS)
 Total of\
 WtPS
 N(%) 188\ 93.1%\ 187\ 92.6%\ 187\ 92.6% 183. 90.6% ```{=html} <!-- -- ``` 189. 93.6% 191\ 94.6%\ 187\ 92.6%\ 187\ 92.6%\ 191\ 94.6%\ 178\ 88.1% 184. 91.1% 193\ 95.5% 190. 94.1% ```{=html} <!-- -- ``` 185. 91.6% 183\ 90.6%\ 182\ 90.1%\ 195\ 96.5%\ 189\ 93.6%\ 182\ 90.1%
 Melek Tassoker et al **Table 2.** Continued
 Location
-
-
 Teeth without pulp stone (WtPS)
 N: number, %: prevalence
-
-
-Teeth without pulp stone (WtPS)
- **Table 3.** Continued
-
-
-Teeth without pulp stone (WtPS)
- **Table 5.** Odds ratios for the presence of pulp stones based on the presence and depth of caries according to tooth location (maxillary or mandibular arch) higher than the findings of da Silva et al., who detected pulp stones in 31.9% of patients. Previous studies reported wide variation in the prevalence of pulp stones (from 8% to 95%) depending on the population, study design, and radiographic method employed.' \* \* A comparison of previ­ous studies that were conducted using various methods is presented in Table 8.
+Teeth without pulp stone (WtPS)  **Table 3.** Continued
+Teeth without pulp stone (WtPS)  **Table 5.** Odds ratios for the presence of pulp stones based on the presence and depth of caries according to tooth location (maxillary or mandibular arch) higher than the findings of da Silva et al., who detected pulp stones in 31.9% of patients. Previous studies reported wide variation in the prevalence of pulp stones (from 8% to 95%) depending on the population, study design, and radiographic method employed.' \* \* A comparison of previ­ous studies that were conducted using various methods is presented in Table 8.
 Consistent with previous research,'' the results of this study showed that the prevalence of pulp stones did not have a statistically significant relationship with sex. Other studies contradicting our findings ' stated that more pulp stones were seen in women, which was associated with a higher prevalence of bruxism in wom~3~en, which can lead to long-term irritation of the teeth.
 The current study revealed a positive correlation between age and the number of pulp stones. Additionally, it was found that the presence of restorations and caries increased the likelihood of pulp stones by 5.33 and 9.23 times in all teeth examined, respectively. Teeth with restorations and caries showed a significantly higher prevalence (73.5% and 62.1%, respectively) of pulp stones than teeth without res­torations or caries. Chronic irritations such as restoration and tooth caries, as well as parafunctions, have been sug­gested to be predisposing factors for pulp stone formation. Other studies in the literature' have reported that pulp stones were not related to age. However, the duration, in­tensity, and frequency of those irritations may also be cru­cial. Therefore, there is a need for longitudinal studies in which radiographic follow-up is performed in patients in order to resolve this issue.
 The results of this study indicated that as the depth of restoration increased, the risk of pulp stone occurrence increased, in accordance with da Silva et al., who used CBCT for pulp stone evaluation in their study. This may be explained through the hypothesis that chronic pulpal irritation leads the pulpodentinal complex to form pulp stones as a defense reaction.'' Deeper restorations may cause greater irritation closer to the pulp and more vascu­lar wall injuries.
@@ -93,8 +59,6 @@ CBCT overcomes the superimposition of structures and has been found to be the be
 As DPR is an integral part of dental check-ups, and pre­vious studies have revealed that pulp stones can be detect­ed well on panoramic radiography, as well as on bite-wing and periapical radiography, and in light of the fact that the patient radiation dose is lower for DPR, this study compar­ed DPR and CBCT for pulp stone detection. Patients were not subjected to any additional radiation exposure as part of this study, since data were collected from patients who had both DPR and CBCT records. In a recent study, it was reported that DPR showed minimal to no distortion. However, the highest distortion was found in the anterior region. Therefore, in this study, DPR and CBCT images of only the posterior teeth (1,616 molar teeth) were com­pared in terms of pulp stone detection.
 Most previous studies have used conventional radiogra­phy or histological examinations to diagnose pulp stones. The prevalence of pulp stones has been found to be higher in histological studies than in conventional radiography studies because calcified masses smaller than 200 pm cannot be seen on radiographs., This is probably due to the inherent shortcomings of 2D imaging systems. It is difficult to distinguish such small calcifications from the results of overlapping with other tissues. CBCT is a supe­rior method for detecting pulp stones compared to conven­tional radiography, as it has greater specificity and accu­racy and overcomes the overlapping limitation.
 In conclusion, within the limitations of this study, the presence of pulp stones was not found to be related with sex, the location of the tooth, or the group of teeth, but pulp stones were found more often in teeth with restorations and caries. It can be concluded that chronic pulp irritation might lead to pulp stone formation. This was a cross-sec­tional study, and there is a need for longitudinal studies with larger samples including radiographic follow-up ex­aminations in order to more precisely characterize the ef­fect of the depth of caries and restorations on pulp stones. DPR, as a 2D imaging system, has inherent limitations that lead to the misinterpretation of pulp stones. CBCT imaging is advised for the examination of pulp stones once there is a suspicion of a pulp stone on DPR.
-
-## **References**
  1. Baghdady VS, Ghose LJ, Nahoom HY. Prevalence of pulp stones in a teenage Iraqi group. J Endod 1988; 14: 309-11.
 2. da Silva E, Prado MC, Queiroz PM, Nejaim Y, Brasil DM, Groppo FC, et al. Assessing pulp stones by cone-beam com­puted tomography. Clin Oral Investig 2017; 21: 2327-33.
 3. Şener S, Cobankara FK, Akgünlü F. Calcifications of the pulp chamber: prevalence and implicated factors. Clin Oral Inves- tig 2009; 13:209-15.

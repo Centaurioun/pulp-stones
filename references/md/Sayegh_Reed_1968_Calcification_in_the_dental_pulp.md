@@ -7,10 +7,6 @@ Microorganisms, as well as various local or systemic diseases, including arterio
 Hill reported the incidence of pulp calcification to be 66 per cent in persons between the ages of 10 and 20 years and 90 per cent between the ages of 50 and 70 years. He considered pulp calcification, which is perivascular or perineural, to be associated with pyorrheal teeth, hyalinized connective tissue, and fibrosis of the pulp. James found early pulpal calcification in 56 per cent of young patients whose teeth were condemned for orthodontic reasons. Willman reported that 87 per cent of .164 teeth examined at random demon­strated pulp calcification.
 According to Orban, calcification is frequently found in normal pulp.
 Boyle, on the other hand, considered it a sign of pulpal degeneration. It appears, then, that calcification may be either a pathologic or a physiologic state of the pulp. This study attempts to survey the frequency of occurrence of pulp calcification in carious and noncarious human teeth at various ages and to describe the histomorphology of these structures.
-
-## **Materials and Methods**
-
-
 This report is based on a histologic survey of the evidence of calcification in 591 human teeth which were used in previous studies.
 The teeth included permanent, erupted, single-rooted, multirooted, and some deciduous teeth.
  **Table II.** Classification of teeth according to structure and location
@@ -20,10 +16,6 @@ Table II shows the histomorpholoic classification of pulpal calcification as doc
 Immediately after extraction, the teeth were placed in buffered 10 per cent formalin. After adequate fixation (3 to 5 days), the teeth were decalcified, embedded in Paraplast, and serially sectioned; they were stained with hema­toxylin and eosin, and in some eases the Mallory and
 Masson's connective­tissue stains were used. Each section was studied for evidence of calcification within the pulp and the adjacent dentine. The location, whether coronal or apical, was recorded, and the calcifications were sorted as to whether they were discrete denticles (true or false) or of the diffuse type and also as to whether they were free (entirely surrounded by pulp tissue), attached (partly 2 ..'th dvAxlhi),u±embedded (entirely surrounded by dentin).
  **Table V.** Incidence of pulp calcification in carious and nonearious young teeth (age 10 to 34) -------------- --------------------- ------------------ ----------------- *No. of teeth *Pulp *Calcified (per studied* calcification* cent )* Carious 212 76 36 Nonearious 146 11 8 -------------- --------------------- ------------------ -----------------
-
-## **Results**
-
-
 Calcification incidence
 Table III reveals the incidence of pulpal calcification in each group.
 Tn Group I, which was composed of young carious teeth, it was noted that, of 212 teeth studied histologically, 76 demonstrated some type of calcification; thus, the incidence of calcification was 36 per cent.
@@ -38,7 +30,6 @@ Fig. 2. This is what is called the denticle type. Although a close similarity to
 The amorphous appearance of this structure was observed in various sizes, and these denticles differed in size from one tooth to another.
 While some of the denticles mea­sured 50 to 100 microns in diameter, others occluded the entire pulpal chamber (Fig. 3).
 Fig. 4 demonstrates the so-called false denticle, with concentric layering *Fig. 1.* Photomicroradiograph of section which represents diffuse type of calcification **-■i\*** Cuxupuav Lhi&with fibrillar type shown in Fig. 7.
-
 *Calcification in dental pulp 377* *Fig. 2»* Photomicroradiograph representing "true" type of denticle.
 Note amorphous homog­enous appearance of this structure.
 *Fig. 3.* Photomicroradiograph showing denticle which almost occluded entire cavity of dental pulp.
@@ -51,10 +42,6 @@ Nodules which closely resembled dentinoid structures were observed on rare occas
 Although most of the nodules (pulp stones) observed were of the free **880** *Sayegh and Reed* *Fig.* 7. Section showing calcific degeneration in dental pulp. Observe needlelike, cylinder type oi calcified material which appeared parallel to collagen fibers.
 type, another form of calcification was observed attached to the dentinal wall. Figs. *6A* and *6B* show calcifications which were very much associated with dentine; this type was not frequently observed. The other rare type of fibrillar (dystrophic) calcification is demonstrated in Fig. 7.
 In a few cases, both true and false denticles were observed in the same tooth. Very infrequently, denticles which almost filled the entire cavity of the pulp were observed. These were seen mainly in the older age group.
-
-## **Discussion**
-
-
 From this study, it would appear that the incidence of pulp calcification in the teeth of children and young adults is increased by the irritation of dental caries. As indicated in Table V, the caries-free teeth had significantly less pulpal calcification than their carious counterparts. These figures lend support to the theory that pulp calcification is a physiologic process.
 Comparison of pulp calcification in caries-free teeth in various age cate­gories (Table IV) reveals that the incidence is much greater in teeth from older patients (over 45) than in teeth from younger ones.
 These figures lend support to the theory that pulp calcification is a physiologic process.

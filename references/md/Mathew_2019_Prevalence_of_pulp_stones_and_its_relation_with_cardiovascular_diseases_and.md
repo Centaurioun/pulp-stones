@@ -1,28 +1,12 @@
 PREVALENCE OF PULP STONES AND ITS RELATION WITH CARDIOVASCULAR DISEASES AND DIABETES MELLITUS USING DIGITAL RADIOGRAPHS: A RETROSPECTIVE STUDY
-
 Shibu Thomas Mathew, Maha Ahmad Al-Mutlaq,Razan Fahad Al-Eid, Danah Mohammed Al-Khural
 Hiba Adam
-
-## **Abstract**
-
-
 Objectives: This study aimed to investigate the usefulness of digital radiographs in detecting the association between pulp stones and the symptoms of cardiovascular diseases (CVDs) and diabetes mellitus (DM).
  Additionally, this study aimed to determine the pervasiveness of pulp stones with independent variables, such as age. gender, and tooth type using digital radiographs.
-
 Methodology: A total of 1030 patients from a university clinic participated in the study. The selection and recruitment of the case extended from 2016 to 2018. Patients were categorized into two groups: medically fit patients and medically compromised patients, who were subjected to intraoral X-ray examination. Radiographs were collected and examined for the presence and absence of pulp stones.
- ## **Results**
-
-The results showed that 86.25% of pulp stones were significantly associated with CVD and DM. By implication. 87.79%
-of participants aged 46-60 years were prone to developing pulp stone. There was a significant difference in pulp stone development between male and female patients.
-
-## Conclusions
+The results showed that 86.25% of pulp stones were significantly associated with CVD and DM. By implication. 87.79% of participants aged 46-60 years were prone to developing pulp stone. There was a significant difference in pulp stone development between male and female patients.
 : The outcome showed a significant relationship between pulp stones and older age. The prevalence of pulp stones is significantly higher among patients with systemic diseases, especially in a cardiac and diabetic population.
-
 Key words: cardiovascular diseases, dental pulp calcification, diabetes mellitus. prevalence, radiography.
-
-## **Introduction**
-
-
 Cardiovascular diseases (CVDs) are major public health problems, and they are defined as diseases of the heart and veins. CVDs could be hypertension, heart illnesses, heart attack, stroke, heart failure, arrhythmia, heart valve issues, coronary illness, deep vein thrombosis, and pulmonary embolism. Moreover, pulp stones are defined as calcified structures found in either or both the coronal region and radicular'pulp.
 The etiological factors involved in the formation of pulp stories have been studied by many researchers, but the etiology is still indistinct in dentistry. Sound, emerging, and developed teeth can have pulp stones.
 Moreover, possible reasons for the formation of pulp stones could be age, orthodontic forces, periodontal diseases, fluoride intake, and systemic diseases.' Additionally, the formation of pulp stones might be related to longstanding aggravations.
@@ -43,10 +27,6 @@ A total of 1030 patients from a university clinic were recruited for this study.
 From Table 2, by far, the greatest pulp stone formation was found among diabetic patients (49.42%) followed by CVD patients (39.95%). Also, 10.62% of CVD patients with DM show pulp stone formation. Moreover, the comparison was done in a statistically significant manner (p-value \<0.05). Across both genders, just over half the sample, 575 were males and 455 were females, of whom 66% of both male and female patients (680/1030) had pulp stone seen in the radiographs. However, the incidence of pulp stone development showed that male patients had a higher likelihood of pulp development than female patients. These findings were statistically significant (p-value \<0.05) (Table 3).
 The prevalence of pulp stones revealed that 27.35% of participants aged 15-30 years had the lowest pulp stone development, whereas 31.47% of participants aged 46-60 years developed stones at this age range, and participants aged 31-45 years had the highest likelihood at 41.18% to develop pulp stones. The differences between age groups are highlighted in Table 4.
 Furthermore, the prevalence of pulp stones distributed among individual tooth types based on the patient's health status showed a statistically significant for all teeth, except teeth #27, #37. and #48 (Table 5). The average pairwise percent agreement showed that the coders had a 94.4% agreement. The examination had a Fleiss kappa value of 0.88, which is excellent. The observed agreement was 0.94, while the expected agreement was 0.53. Krippendorff s alpha for the analysis was 0.883. which is above Krippendorff s benchmark of 0.800. The inter­observable test provided assurance and confidence in the study results.
-
-## **Discussion**
-
-
 This study assessed the association between pulp stones and symptoms of
 CVDs and DM and determined the pervasiveness of pulp stones with independent variables, such as age, gender, and tooth type using digital radiographs.
 CVD is the most common cause of mortality and morbidity in the diabetic population. The latest assessment by the International Diabetic
@@ -64,17 +44,11 @@ However, further investigations that take these factors into account are warrant
 More pulp stones were found among male participants than in female participants. However, the findings of this study oppose those of previous studies, of which they found that female patients developed more pulp stones than male patients. The investigation of Horsley et al., Talla et al., and Bains et al. has shown a slight increase in the incidence of stone development in the female population than in the male population.'
 Finally, some important drawbacks need to be considered. First, anterior teeth were excluded from our sample, so any pulp calcification in the anterior teeth was not recorded. Second, the sample tended to miss people who have other systemic diseases that showed calcification in other body organs such as kidney stones, cranial calcifications, gall bladder stones, and breast calcifications. Third, the current study is not specifically designed to record the pulp stone histologically, only radiographically.
 This study suggests that patients with pulp stones have high susceptibility to develop DM and CVDs. Therefore, patients should be screened to assess such complications at an early stage. Further research is recommended to determine the causes of pulp stone formation.
-
-## **Conclusions**
-
-
 The results of this study support the idea of a significant association between the development of pulp stones hi DM and CVD patients. Moreover, this study provides additional evidence of the increased formation of pulp stones with age. Further studies on pulp stones can be carried out if longitudinal examinations could affirm a connection between heart diseases and pulp stone development.
 Conflicts of Interest Statement
 None
 Acknowledgements
 None.
-
-## **References**
  1. Khojastepour L, Bronoosh P. Khosropanah S, Rallimi E. Can dental pulp calcification predict the risk of ischemic cardiovascular disease?. Journal of Dentistry (Tehran. Iran). 2013 Sep;10(5):456.
 1. Stuart C, White P, Michael J. Oral Radiology: principles and interpretation. ELSEMER INDIA: 2014.
 2. Holtgrave EA, Hopfenmiiller W, Ammar S. Abnormal pulp calcification in primary molars after fluoride supplementation. Journal of Dentistry for Children. 2002 May l;69(2):201-6.
@@ -106,7 +80,5 @@ Riyadh Elm University. An Namudhajiyah. Riyadh 12734, Saudi Arabia
 Phone no. +966534014050
 Email: smathew @ riyadh.edu.sa
 Table 1: Comparison of pulp stone prevalence between medically fit and medically compromised patients.
-
 Comparison of pulp stone prevalence between\ medically fit and medically compromised patients
-Medically compromised 64%
-■ Medically fit ■ Medically compromised
+Medically compromised 64% ■ Medically fit ■ Medically compromised

@@ -2,15 +2,10 @@
 Clinical aspects of pulp stones: A case report series Aspekty kliniczne kamieni miazgi - seria przypadkow
 Krystyna Pietrzycka-, Halina PawlickaB
 Department of Endodontics, Medical University of Lodz, Poland
-A - research concept and design; B - collection and/or assembly of data;
- **Cite as**
+A - research concept and design; B - collection and/or assembly of data;  **Cite as**
 Pietrzycka K, Pawlicka H. Clinical aspects of pulp stones: A case report series. *Dent Med Probl.* 2020;57(2):213-220. doi:10.17219/dmp/117944 **DOI** 10.17219/dmp/117944 **Copyright** © 2020 by Wroclaw Medical University
 This is an article distributed under the terms of the
 Creative Commons Attribution 3.0 Unported License (CC BY 3.0) (<https://creativecommons.Org/licenses/by/3.0/>).
-
-## **Introduction**
-
-
 Pulp stones (PSs) are defined as calcified foci that are observed in the coronal or, less frequently, radicular pulp cavity. They are found in the dental pulp of the teeth in primary and permanent dentition. These calcified struc­tures can be detected in the pulp of healthy, infected, and even impacted teeth. Dental pulp calcifications were mentioned for the first time in 1921 by Norman and Johnson as dental pulp nodules; this term was later modified to denticles. Kronfeld and Boyle classified pulp calcifications histologically into discrete 'true' or 'false' forms, the former containing irregular dentine and the latter being degenerative pulp calcifications. Other studies have proposed new classifications. Based on their size, PSs have been divided into fine and dif­fuse mineralization, and based on location - into em­bedded and free types. Pulp stones may be embedded, attached to dentin walls or free within the pulp tissue. The exact etiology of PS formation still remains unclear. Some factors that have been implicated in PS forma­tion include pulp calcification, aging, orthodontic tooth movement, periodontal disease, various systemic dis­eases, genetic predisposition, bacterial infection, deep caries, restorations, and calcifying nanoparticles. Pre­vious studies have reached no consensus regarding the prevalence of PSs, though reports range from 8% to 90%, depending on the study type, design, and radiographic technique employed. Pulp stones may range in size from a macroscopic to microscopic mass, less than 200 pm, beyond radiographic resolution. The histological method of evaluation is reported to yield higher values than the radiographic method.,
 Calcifications within the pulp may lead to a poorer out­come of a root canal procedure, as they can block access to the root canals, and hinder their subsequent cleaning and shaping. The paper describes 4 clinical cases of den­ticles located in the coronal and radicular pulp, and the therapeutic methods of denticle removal with different techniques and instruments.
 graphy (RVG) showed an extensive filling on the occlu­sal surface, the presence of a PS within the pulp cavity (homogenous radiopaque contrast) and a periapical le­sion (Fig. 1A). A diagnosis of chronic apical periodon­titis was made and antiseptic RCT was scheduled. After isolating the tooth with a rubber dam, the temporary filling was removed. The presence of an extensive PS blocking the orifice of the palatal canal was confirmed with an operating microscope (OM) (Labomed Prima DNT®;
@@ -56,10 +51,6 @@ ESPE) were inserted. At the next appointment, 4 canal orifices were detected: pa
 Gates-Glidden drills (Dentsply Sirona) were applied to prepare the canal orifices. After preparing a glide path with hand instruments, the working length was deter­mined with the use of an apex locator and the
 Mtwo ro­tary files were used up to No. 30. During the mechanical preparation, 5% NaOCl and EDTA irrigation solutions were administrated with ultrasonic activation. All canals were filled with the thermal method of gutta-percha and AH Plus (Dentsply Sirona) as a sealer. The canal orifices were protected by a flowable, colored composite mate­rial and the cavity within the tooth crown was filled with Herculite XRV
 Ultra® (Kerr Dental). Control RVG was performed (Fig. 4D).
-
-## **Discussion**
-
-
 Denticles are foci of calcification in the dental pulp, lo­cated mostly in pulp chambers. Denticles differ in size, ranging from microscopic particles to larger masses that nearly obliterate the pulp chamber and are visible on ra­diographs as dense, radiopaque masses. Although the etiological agents in the formation of pulpal calcifica­tions are not completely understood, the gender and age of the patient, various systemic disorders and long-term irritation, such as deep caries and extensive restorations, have been proposed as possible factors in the formation of PSs. The association of PSs and the age of patients has been assessed by researchers in previous studies. No significant correlation with an increasing age was found in the studies by Aslantas et al. and Kannan et al., This data is in agreement with the present study.
 Many prevalence studies have identified PSs using ra­diography. Pulpal calcifications appear radiographically as dense, radiopaque masses. When the diameter of a PS is smaller than 200 pm, a diagnosis of denticles cannot be made using dental radiography. The most commonly used radiographic techniques to detect denticles are pano­ramic radiographs, intraoral periapical radiographs and bitewing radiographs. The CBCT imaging has also been reported to increase predictability in treating calci­fied canals.
 A small number of studies analyzing the location of denticles in the pulp cavity have been published.,, According to Syrynska et al., denticles occurred in the pulp chambers of 69.4% of individuals;
@@ -74,10 +65,7 @@ Recently, guided endodontics has become an optional solution for cases with seve
 Micro-guided endodontics provides a pre­cise, fast and operator-independent technique without the unwanted removal of enamel and dentin. Due to the rapid technological progress in dentistry, guided end­odontics may become standard in the future and may also be established in endodontic practices.
 ORCIDiDs
 Krystyna Pietrzycka © <https://orcid.org/0000-0003-4664-0890>
-Halina Pawlicka © <https://orcid.org/0000-0002-0135-0673>
-
-## **References**
- 1. Langeland K, Rodrigues H, Dowden W. Periodontal disease, bac­teria, and pulpal histopathology. *Oral Surg Oral Med Oral Pathol.* 1974;37(2):257-270.
+Halina Pawlicka © <https://orcid.org/0000-0002-0135-0673>  1. Langeland K, Rodrigues H, Dowden W. Periodontal disease, bac­teria, and pulpal histopathology. *Oral Surg Oral Med Oral Pathol.* 1974;37(2):257-270.
 2. Kronfeld R, Boyle PE. *Histopathology of the Teeth and Their Surround­ing Structures.* 4 ed. London, UK: Henry Kimpton; 1955.
 3. Mahajan P, Monga P, Bahunguna N, Bajaj N. Principles of manage­ment of calcified canals. *Indian J Dent Sci.* 2010;2(Suppl):3---5.
 4. Arys A, Philippart C, Dourov N. Microradiography and light micro­scopy of mineralization in the pulp of undemineralized human pri­mary molars. *J Oral Pathol Med.* 1993;22(2):49-53.

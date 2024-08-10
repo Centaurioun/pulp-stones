@@ -1,14 +1,6 @@
-Original Article
-
-# Detecting calcified pulp stones in patients with periodontal diseases using digital panoramic and periapical
-radiographies
+Original Article radiographies
 Gin Chen \*, Liang-Gie Huang , Pei-Cheng Yeh * Division of
-
-## **Introduction**
-
-
-Pulpal calcified structures are fairly common. Such calcifi­cation of dental pulp tissue, often known as denticle,
-pulp stone, or dystrophic calcification, has been studied for over a decade. Pulp stones may occur in any one or multiple teeth, deciduous or permanent, healthy or disease, and even in unerupted or impacted teeth. Pulp stone calci­fications vary in number from one or more in a single tooth or in multiple teeth. Their size varies from minute particles to large calcified mass, occluding a part or the entire pulp cavity. Pulp stones are more often seen in coronal pulp although they are also found in radicular areas. These calcifications and/or stones are usually asymptomatic, except when impinging on the nerve or blood vessel. (see Figs. 1 and 2)
+Pulpal calcified structures are fairly common. Such calcifi­cation of dental pulp tissue, often known as denticle, pulp stone, or dystrophic calcification, has been studied for over a decade. Pulp stones may occur in any one or multiple teeth, deciduous or permanent, healthy or disease, and even in unerupted or impacted teeth. Pulp stone calci­fications vary in number from one or more in a single tooth or in multiple teeth. Their size varies from minute particles to large calcified mass, occluding a part or the entire pulp cavity. Pulp stones are more often seen in coronal pulp although they are also found in radicular areas. These calcifications and/or stones are usually asymptomatic, except when impinging on the nerve or blood vessel. (see Figs. 1 and 2)
 Despite a number of microscopic and histochemical studies, the exact causes of pulp calcification remains largely unclear., A host of factors like age, dental trauma, periodontal disease, orthodontic treatment and systemic disease are implicated., The prevalence of pulp stones ranges from 8% to 90%.,, The detection of pulpal calcifications in human dental pulp, based on radiographic examinations, has been reported to be 2.1%---63.6% across different populations., The occurrence of pulp calcifi­cations are generally believed to be under-estimated. That is mainly because small calcified masses (\<200 urn) are not easily detected with radiographic imaging. The current digital imaging systems, including periapical, panoramic and cone-beam computed tomography radiography can provide more realistic and accurate images. Hence, visualizing the orientation and dimensions of pulpal struc­tures can be better in replicating and measuring the pulp stone calcifications. However, no such related investigation has been reported regarding two commonly used clinical radiographic techniques on diagnosing pulp tissue disease and occurrence of pulp stone calcifications.
 The purpose of this study was: (a) to compare two commonly used digital radiographic techniques, i.e., panoramic and periapical radiograhy, in detecting pulp stone calcifications at dental pulps of patients with peri­odontal diseases; (b) to determine the association between
 Figure 1 Digital Panoramic radiography is a commonly used clinical tool to quantify the pulpal radiopacities or calcifications (red circle).
@@ -35,12 +27,7 @@ Regarding the location and root number of teeth, pulp stones in one, two and thr
 DPA), followed by the maxillary second molar (24.9% in DPR vs 19.6% in
 DPA), and mandibular first molar (15.6% in DPR vs 17.2% in DPA) (P \< 0.05). The mandibular incisors were the least affected teeth (0.3% in
 DPR vs 2.4% in DPA) (Table 2). Overall, 8.3% (1031/12407) of teeth had pulp stones as examined by DPR examination, whereas 10.6% of the teeth (1326/12407) had a pulp stone easily detected in DPA im­ages. We suggested that digital periapical radiography examinations are a great opportunity to observe and identify pulpal calcification prior aggressive dental pro­cedures to be scheduled (Table 1).
-
-## **Discussion**
-
-
 Pulpal calcifications occur widely in dental pulps of healthy or diseased humans, and even in un-erupted or impacted Table 1 Distribution of examined teeth with pulp stone calcification by patients characteristics.
-
 Full Mouth
 Pulp stone identified
 Yes No
@@ -80,8 +67,6 @@ The authors gave no conflicts of interest relevant to this article.
 Acknowledgements
 The authors would like to thank the Biostatistics Task Force of Taichung
 Veterans General Hospital, Taichung, Taiwan for their data analysis.
-
-## **References**
  1. Sayegh FS, Reed AJ. Calcification in the dental pulp. *Oral Surg Oral Med Oral Pathol* 1968;25:873-82.
 2. Moss-Salentijn L, Hendricks-Klyvert M. Calcified structures in human dental pulps. *J Endod* 1988;14:184-9.
 3. Sundell JR, Stanley HR, White CL. The relationship of coronal pulp stone formation to experimental operative procedures. *Oral Surg Oral Med Oral Pathol* 1968;25:579-89.

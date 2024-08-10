@@ -3,23 +3,8 @@ Risk for Kidney Stone
 Najmeh Movahhedian Abdolaziz Haghnegahdar\*, Fatemeh Owji a Department of Oral and Maxillofacial Radiology, Dental School, Shiraz
 University of Medical Sciences, Shiraz, Iron; b Student Research
 Committee, Dental School, Shiraz University of Medical Science, Shiraz,
-Iran
-## **Abstract**
-
-
-**
-## **Introduction**
-
-:** Conflicting researches exist on relationship between pulp stones and systemic- disorders. Nephrolithiasis is a common disease with severe pain and discomfort with increasing prevalence worldwide. The purpose of this study is to evaluate the correlation between pulp and kidney stones to help find a method for early detection of kidney stones. **Methods and Materials:** the sample of this case-control study comprised of 154 subjects (77 patients with and 77 patients without kidney stone approved by sonographic examination). Two oral and maxillofacial radiologists evaluated their panoramic images for the presence of pulpal stones. **Results:** A total of 42.9% of subjects showed pulp stones. Most of the teeth with pulp stone in case and control groups were molars (86.30% and 72.97%, respectively). In the group with kidney stones, pulp stones were detected in 38 patients (49.4%), while in the control group, they were detected in 28 subjects (36.4%). Although there was not a significant relationship between the presence/absence of pulp stone and kidney stone (P=0.143), there was statistically significant association between number of teeth with pulp stone in a patient and the presence of kidney stone (P\<0.013). The chance of having kidney stone is 5.78 times higher in the subjects having pulp stone in three teeth or more (\ 3 teeth). **
-## **Conclusions**
-
-:** Although there is not a correlation between the presence of pulp and kidney stone, the chance of having kidney stone is 5.78 times higher in the subjects with \ 3 teeth having pulp stone. Thus, the number of teeth with pulp stone can serve as a predictor for possibility of having kidney stone.
-
+Iran ** :** Conflicting researches exist on relationship between pulp stones and systemic- disorders. Nephrolithiasis is a common disease with severe pain and discomfort with increasing prevalence worldwide. The purpose of this study is to evaluate the correlation between pulp and kidney stones to help find a method for early detection of kidney stones. **Methods and Materials:** the sample of this case-control study comprised of 154 subjects (77 patients with and 77 patients without kidney stone approved by sonographic examination). Two oral and maxillofacial radiologists evaluated their panoramic images for the presence of pulpal stones. **Results:** A total of 42.9% of subjects showed pulp stones. Most of the teeth with pulp stone in case and control groups were molars (86.30% and 72.97%, respectively). In the group with kidney stones, pulp stones were detected in 38 patients (49.4%), while in the control group, they were detected in 28 subjects (36.4%). Although there was not a significant relationship between the presence/absence of pulp stone and kidney stone (P=0.143), there was statistically significant association between number of teeth with pulp stone in a patient and the presence of kidney stone (P\<0.013). The chance of having kidney stone is 5.78 times higher in the subjects having pulp stone in three teeth or more (\ 3 teeth). ** :** Although there is not a correlation between the presence of pulp and kidney stone, the chance of having kidney stone is 5.78 times higher in the subjects with \ 3 teeth having pulp stone. Thus, the number of teeth with pulp stone can serve as a predictor for possibility of having kidney stone.
 **Keywords:** Dental Pulp Stone; Kidney Stone; Nephrolithiasis; Pulp Calcification; Radiography
-
-## **Introduction**
-
-
 Pulp stones are definite calcified foci which are seen in coronal/radicular pulpal spaces of teeth \[1\]. They mostly occur in coronal pulp chamber of maxillary posterior teeth in both primary and permanent dentition \[2\], Pulp stones larger than 200 pm are detectable in projectional radiographic examinations \[3\]. They vary in size and shape; they may be round or ovoid, single or multiple \[4\], Their prevalence is highly variable in different reports, ranging from 8% to 95% \[3\]. Pulp stones make it difficult or impossible to approach the root canals, by narrowing their pathways which can cause failures in endodontic therapies.
 Although the association of pulp stones with caries, pulpal irritations, dental restorations, periodontal diseases, epithelial rests in the pulpal tissue, aging, gender, and orthodontic movements of the teeth has been examined \[2, 5-9\], conflicting results on relationship between systemic disorders and pulp stones still exist in the literature.
 As pulp stones are ectopic calcifications, their possible correlation with calcifications in other organs seems to be of great interest currently. In a study on the relationship between pulp and salivary gland calcification, no significant association was found \[10\]; while another study on evaluating the association of pulp stone with coronary artery stenosis showed positive results \[11\].
@@ -27,10 +12,6 @@ Nephrolithiasis is a common disease which its prevalence is increasing worldwide
 Dental panoramic examination is an integral part of dental check-ups.
 Moreover, studies showed that pulp stones can be detected well in panoramic as well as in periapical and bitewing radiographies \[15-18\].
 The purpose of the present study was to determine the correlation between pulp stones and kidney stones in a selected population, using panoramic views. The results of this study may be helpful in early detection of kidney stones and preventing the undesirable consequences.
-
-## **Materials and Methods**
-
-
 Patients referred to the radiology and sonography department of Namazi
 Hospital in Shiraz, Iran, for evaluation of the presence of kidney stones during a one-year period, were asked to take part in the this case-control study. Among these patients, 77 subjects with documented kidney stones based on sonography and 77 subjects with sonographic approval of not having any kidney stones were selected as the study and control group, respectively. The sample size was calculated based on prevalence of pulp stone in a selected Iranian population (P=12%) \[19\] and expected value in cases (P=30%) at a=0.05 and j5=0.20.
 To be included in the study, subjects should have necessary indication for panoramic radiography, not having more than five missing/extracted teeth (including third molars) or restorative crowns and deep carious lesion/amalgam fillings that obscure pulp chamber in the radiograph.
@@ -49,10 +30,6 @@ In the group with kidney stone, pulp stones were detected in 38 patients (49.4%)
 Mann- Whitney U test showed that there was a statistically significant association between number of teeth with pulp stone and the presence of kidney stone (P=0.013). Moreover, the OR index demonstrated that the chance of having kidney stone is 5.78 times higher in the subjects having pulp stone in three or more teeth (95% CI: 2.013-16.592). This chance was not significantly different between those who had 1-2 teeth with pulp stone and those without pulp stone (OR=0.820, 95% CI: 0.378-1.778) (Table 2).
 Regarding the distribution of pulp stones in different tooth types, molar teeth were the most frequent tooth type with radiographically detectable pulp stone. In the group with kidney stone, among 73 teeth which had pulp stone, 63 were molar teeth (86.30%) most of which were first molars (40 first molar teeth, 54.80%). Similarly, in the control group, among 37 teeth with pulp stone, 27 (72.97%) were molar teeth (16 first molar teeth with prevalence of 43.24%) (Table 3).
 Focusing on the pulp stone, the data analysis revealed that among all the patients,\_66 subjects (42.9%) showed pulp stones at least in one tooth. Regarding the relationship between age and pulp stone, the result of independent t-test showed that the mean age of the patients with pulp stone (44.80 ± 11.56) was significantly higher than subjects without pulp stone (40.40±11.32) (P=0.021). The result also showed that there was no association between gender and pulp stones (P=0.141) (Table 4).
-
-## **Discussion**
-
-
 The present study evaluated the correlation between the prevalence of pulp stone in panoramic radiography with the presence of kidney stone in a selected population.
 Different values are reported for prevalence of pulp stones in patients (12-72.4%) and teeth (5-19.3%) for different populations \[2, 3, 6-8, 10, 19\]. In the present study we found 42.9% of patients to have radiographically detectable pulp stones. However, such findings are not completely comparable because of different methods used. Most of the studies, like our study, reported the molars (specially the first molars) to be the most frequently affected teeth \[2, 3, 6-8\].
 So, the determination of pulp stone prevalence relying on just posterior teeth, may estimate it higher than the actual value; while most of the studies used posterior bitewing or periapical radiographs for the evaluation, it seems that full mouth radiographic examination or panoramic radiography that can depict the whole dentition may be considered as more valid tools. Since studies showed that pulp stones can be detected well in panoramic radiography \[15-18\] and moreover, the patients dose would be lower in panoramic examination, the present study used panoramic for this purpose.
@@ -63,17 +40,11 @@ There is a dispute in the literature regarding the correlation between pulp ston
 In contrast to these findings, there are other studies which found no correlation between pulp stones and systemic disorders such as cardiovascular diseases \[22\]. Kreil *etal.* \[27\] who histologically evaluated dental pulp vasculatures found no arteriosclerotic changes in atherosclerotic monkeys. In parallel, Kansu *et al.* \[4\] also demonstrated that there was no association between pulp and carotid artery calcification in patients with renal transplantation. However, the results of the latter study are in complete dispute with the study of Nasström *et al.* \[28\] that reported a positive association in this regard.
 Ertas *et al.* \[3\] found no association between the presence of pulp stone and kidney stone. Similar results were witnessed in the present study. But at the same time, we found that although there is no correlation between the presences of these two phenomena, strong correlation exists between the number of teeth with pulp stones and kidney stone. As if we have calcified particles in three teeth or more, it is 5.78 times more probable to detect kidney stones, too. With the mentioned limitation for projectional radiography, we may expect that with a more precise method, this correlation would be even stronger.
 However, in spite of this strong correlation, it would not seem appropriate to make a stringent generalizable estimation due to limited sample size. It would be helpful if a new study with a larger sample size is designed.
-
-## **Conclusions**
-
-
 In the present study 42.9% of subjects showed pulp stones in the panoramic view. Most of the teeth with pulp stone in the case and control groups were molars (86.30% and 72.97%, respectively). Although there is not a correlation between the presence of pulp and kidney stone, the chance of having kidney stone is 5.78 times higher in subjects with three or more teeth having pulp stone. Thus, the number of teeth with detectable pulp stone in panoramic radiography can serve as a predictor for the probability of having kidney stone. Since panoramic radiographs are routinely ordered in dental examinations, dental professionals can use them to screen patients who are at the risk of kidney stone. Beside benefit of patients, this will accentuate the brilliant roll of dentists in public health.
 Acknowledgment
 This study was supported by Shiraz University of Medical Science,
 Shiraz, Iran.
 Conflict of Interest: 'None declared'.
-
-## **References**
  1. Aleksova P, Serafimoski V, Popovska M, Ristovski M. Pulp stones can help in detection of calculus in the kidneys and/or in the bile\--fact or fiction? Pril (Makedon Akad Nauk Umet Odd Med Nauki).
  2013;34(2):159-67.
 2. Sisman Y, Aktan AM, Tarim-Ertas E, Ciftci ME, Sekerci AE. The prevalence of pulp stones in a Turkish population. A radiographic survey. Med Oral Patol Oral Cir Bucal. 2012;17(2):e212-7.

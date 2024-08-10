@@ -1,17 +1,8 @@
-DE GRUYTER OPEN
-*ARSMedica Tomitana - 2017; 3(23): 137-141*
-*10.1515/arsm-2017-0024*
+DE GRUYTER OPEN *ARSMedica Tomitana - 2017; 3(23): 137-141* *10.1515/arsm-2017-0024*
 Gheorghiu Irina-Maria, Perlea Paula, Mitran Loredana, Iliescu
 A.A., Scarlatescu Sanziana, Suciu Ioana, Mitran M.
 Dental lesions and restorative treatment in molars 1. Department of Restorative Odontotherapy, Faculty of Dental Medicine, UMF "Carol Davila" Bucharest 2. Department of Endodontics, Faculty of Dental Medicine, UMF "Carol Davila" Bucharest.
 3. Department of Otorhinolaryngology, Elias Hospital 4. Department of Oral Rehabilitation, Faculty of Dental Medicine, UMF Craiova 5. Department of Obstetrics and Gynecology, Faculty of Medicine, UMF "Carol Davila" Bucharest.
-
-## **Introduction**
-
-
-## **Abstract**
-
-
 This article review specific clinical issues of the molar teeth, as well as the therapeutic approach of their pathology. The dental pathology we face in the group of molars is related to: dental caries, dental trauma (crown and crown-root fractures), dental wear phenomena. The therapeutic approach of the molar teeth is represented by: restoration of the loss of hard dental tissues; endodontic treatments of pulpal and periapical complications; surgical treatment. The restorative treatments in molars are: direct restorations, with or without supplementary anchorage for obturations; inlay, onlay; prosthetic crown.
 Keywords: molar; dental caries; crown trauma; dental wear phenomena; coronal restoration **Paula Perlea**
 Faculty of Dental Medicine, UMF "Carol Davila" Bucharest Calea Plevnei 17-23, Bucharest email: <paula.perlea@gmail.com>
@@ -34,11 +25,7 @@ Another way to restore dental morphology uses inlay or onlay, depending on the m
 Prosthetic restoration of molar crown integrity takes its place when massive destruction no longer allows restoration by simple or armed obturation. Most of the time, the loss of dental structure tissue is so extended that only the tooth root is present on the dental arch. In these situations, endodontic treatment is required, followed by prosthetic restoration using root posts and prosthetic crown like: all-metal crown, all ceramic crown, total metal-ceramic crown, ceramic crown on zirconium. In the situation of massive dental crown destruction resulting from the slow evolution of chronic dental caries, we are often confronted with the problems related to the vertical space needed for a correct insertion of the restoration. The antagonist tooth migrates vertically thus reduces the space between them and the inter-cuspal relations are modified. This condition also appears when an incorrect restoration was realized without respect for occlusal morphology and the occlusal normal contacts \[15\]. The design and insertion of a proper restoration is unfortunately very difficult and often complex procedures may be required to create an adequate vertical space: enameloplasty or coronary amputation have to be performed on the antagonist tooth in order to correct the occlusal plane and permit the insertion of the prosthesis restoration. These procedures involve not only high cost, but more than that, sacrifice of dental health tissues. There are situations when even such dental procedures cannot improve the clinical situation.
 Acknowledgements
 For this article all the authors have equal contributions.
-*Figure 4 - Crown preparation for ceramic inlay*
-
-## **References**
-
- 1.  Popa, M.P., Bodnar, D. & Varlan, M.C. (2006). *Manual de Odontoterapie Restauratoare,* Ed. Univ. Carol Davila, Bucuresti.
+*Figure 4 - Crown preparation for ceramic inlay*  1.  Popa, M.P., Bodnar, D. & Varlan, M.C. (2006). *Manual de Odontoterapie Restauratoare,* Ed. Univ. Carol Davila, Bucuresti.
  2.  Fox, C. (2010). Evidence summary: what do dentists mean by prevention' when applied to what they do in their practices? *Br Dent J. 208(8),* 359-363. doi: 10.1038/sj.bdj.2010.371.
  3.  Shanbhog, R., Godhi, B.S., Nandlal, B., Kumar, S.S., Raju, V. & Rashmi, S. (2013). Clinical consequences of untreated dental caries evaluated using PUFA index in orphanage children from India. *JInt Oral Health.* 5(5), 1-9..
  4.  Filstrup, S.L., Briskie, D., da Fonseca, M., Lawrence, L., Wandera, A. & Inglehart, M.R. (2003). Early childhood caries and quality of life: child and parent perspectives. *Pediatr Dent.

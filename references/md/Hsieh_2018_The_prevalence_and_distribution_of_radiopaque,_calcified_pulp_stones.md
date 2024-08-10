@@ -4,8 +4,7 @@ The prevalence and distribution of radiopaque, calcified pulp stones: A cone-bea
 Chen-Yu Hsieh, Yu-Chiao Wu, Chi-Chun Su, Ming-Pang Chung, Ren-Yeong
 Huang, Pei-Yueh Ting, Cheng-Kai Lai,
 Katherine Shaotzu Chang, Yi-Wen Cathy Tsai, Yi-Shing Shieh *School of Dentistry, Tri-Service General Hospital and National Defense
-Medical Center, Taipei 11490, Taiwan*
- \* Corresponding author. Fax: +886 2 87927147.
+Medical Center, Taipei 11490, Taiwan*  \* Corresponding author. Fax: +886 2 87927147.
 *E-mail address:* ndmcyss@ndmctsgh.edu.tw (Y.-S. Shieh).
 <https://doi.Org/10.1016/j.jds.2017.06.005 1991 -7902/© 2018 Association for Dental Sciences of the Republic of
 China. Publishing services by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (<http://creativecommons.Org/licenses/by-nc-nd/4.0/>).
@@ -13,7 +12,6 @@ China. Publishing services by Elsevier B.V. This is an open access article under
  Publishing services by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (<http://creativecommons>.
  org/licenses/by-nc-nd/4.0/).
  **
-## **Materials and Methods**
 Successful endodontic treatment hinges on the ability to accurately locate, clean, shape, and obturate the three­dimensional root canal system. Pulp calcification presents difficulties in endodontic treatment: canal orifices may be obscured which increases the difficulty of pulp chamber access and the risk of instrument breakage.
 Calcified structures are fairly common in human dental pulps. The two main morphological forms of pulp calcifi­cations are discrete pulp stones (denticles or pulp nodules) and diffuse calcifications. Pulp stones tend to present themselves more coronally as discrete and concentric cal­cifications, while radicular calcifications are more rare and exist more diffusely. Pulp stones may be embedded, attached to dentin walls, or occur freely within the pulp tissue. They are found in both deciduous and permanent teeth. The exact etiology of pulp stone formation remains unclear, However, several factors that have been impli­cated in stone formation, including: pulp calcification, aging, orthodontic tooth movement, periodontal disease, various systemic diseases, genetic predisposition, bacterial infection, deep caries, and restorations.
 Previous studies have reached no consensus regarding prevalence of pulp stones and reported results range from 8% to 90%. Sizes of pulp stones vary from minute particles to masses large enough to obliterate the pulp chamber. In clinical practice, pulp stones can be identified in periapical and bite-wing radiographs. However, pulp stones smaller than 200 gm in diameter are undetectable in these radio­graphs, therefore actual incidences may be higher.
@@ -49,23 +47,16 @@ Results
 Of the 144 patients, 120 patients (83.3%) were found to have one or more pulp stones in our CBCTexamination. In general, pulp stones were significantly higher in males than females (90.6% vs. 72.9%, *P =* 0.006). Although not statistically different, patient age was divided into four groups and the results showed the prevalence of pulp stones to be highest among 20---39 years (86.8%), followed by \ 60 years (85.3%), \<20 years (83.3%), and 40-59 years (80.3%) (Table 1).
 In the examined 2554 teeth using CBCT, there were 800 (31.3%) teeth with pulp stones. Prevalence of pulp stones between dental arches was significantly different (P \< 0.001) in which the maxilla reported 36.4% and the mandible 26.6%. The prevalence of pulp stones were similar between right- and left-sided teeth (32.2% vs. 30.4%,
 Table 1 Distribution of examined teeth with pulp stones by patients characteristics.
-
 P = 0.327). The prevalence of pulp stones among tooth types were also substantially different (P \< 0.001): pulp stones occurred most frequently in the first molar (50.0%), followed by the second molar (46.2%), and lastly the second premolar (19.1%) and first premolar (18.8%) (Table 2).
 The comparison of pulp stones prevalence between right- and left-sided teeth was not significantly different in the maxilla nor mandible (P = 0.097, 0.083, shown as Fig. 3). Distribution of pulp stones among tooth type was significantly different in both the maxilla and mandible (P \< 0.001, both) in which the prevalence was highest in the first molar (Table 3).
 Outcome dependency of individuals with multiple teeth and the effects of introducing dental arch, side and tooth type into the multivariable GEE logistic model were accounted for simultaneously using generalized estimating equation (GEE). The presence of pulp stones was signifi­cantly lower in mandibular teeth than in the maxilla (adjusted odds ratio \[aOR\], 0.66; 95% confidence interval \[Cl\], 0.54-0.81). Compared to incisors, the presence of pulp stones was significantly lower in the first premolars (aOR, 0.53; 95% Cl, 0.37---0.75) and second premolars (aOR, 0.55; 95% Cl, 0.41---0.74) but significantly higher in the first molars (aOR, 2.29; 95% Cl, 1.66---3.16) and second molars (aOR, 1.94; 95% Cl, 1.39-2.71) (Table 4).
 Presence of pulp stones was further analyzed separately in maxillary and mandibular teeth. In maxillary teeth, the result demonstrated the prevalence of pulp stones to be significantly lower in first premolar (aOR, 0.25; 95% Cl, 0.15---0.43) than second premolars (aOR, 0.26; 95%
 Cl, 0.16---0.41) and was significantly higher in the first molars (aOR, 1.96; 95% Cl, 1.28---3.00) compared to incisors. Notably, we found that the risk of pulp stones to be significantly higher in canines (aOR, 2.03; 95% Cl, 1.41---2.93) than incisors in mandibular teeth (Table 5).
 Table 2 Distribution of examined teeth with pulp stones by teeth characteristics.
-
 Figure 3 Distribution of examined teeth with pulp stones by left or right side in the maxillary and mandibular teeth.
-
-## **Discussion**
-
-
 This study uses a non-invasive technique to evaluate the prevalence of pulp stones and its associations with gender, age, tooth type, dental arch, and dental side. Previously, most pulp stones studies used conventional radiography or histological examination. In conventional radiographs, the diameter of a calcified structure must exceed 200 pm to be detected, therefore, true prevalence of pulp stones could have been higher. Additionally, on periapical and bite­wing radiographs, pulp stones identification may be hin­dered due to overlapping with alveolar bone. A previous study of pulp calcification in 132 human teeth showed prevalence to be higher in histological surveys than con­ventional radiographic examination. However, this exper­imental design required teeth extraction, and each tooth underwent limited numbers of sectioning. In the present study, we utilized CBCT examination to detect pulp stones in multiple aspects, thus overcoming the limitation of conventional radiographs and histology examination. The number of clinical practices utilizing CBCT as a diagnostic tool has been growing.
 CBCT helps dentists to better un­derstand the relationships among teeth, dental arches, and facial skeleton structures in a three dimensional space. In root canal treatment, CBCT helps dentists to correctly di­agnose and identify the complexity of root canal systems, thus increasing the success rate of non-surgical and surgical
 Table 4 Multivariable GEE type logistic regression anal­ysis of associated factors with pulp stones in total examined teeth.
-
 Using CBCT scans for examination, our study detected the prevalence of pulp stones to be 83.3% in people, and 31.3% in teeth. The prevalence of pulp stones has also been examined in other studies, with varying results ranging from 8% to 90%. Possible explanations for the lack of consensus include: First, the prevalence of pulp stones may differ in ethnic and geographical backgrounds. For example, Hamasha and
 Darwazeh reported pulp stones prevalence in radiographs to be 51% in 814
 Jordanian adults and 22% in teeth. Utilizing bitewing radiographs,
@@ -83,8 +74,6 @@ The authors declare no conflicts of interest related to this study.
 Acknowledgements
 This study was supported by Tri-Service General Hospital, Taipei,
 Taiwan, R.O.C (Grant No. TSGH-C105-158, C105-030 and C105-160).
-
-## **References**
  1. Hammad M, Qualtrough A, Silikas N. Evaluation of root canal obturation: a three-dimensional in vitro study. *J Endod* 2009; 35:541-4.
 2. Kansu O, Ozbek M, Avcu N, Aslan U, Kansu H, Genctoy G. Can dental pulp calcification serve as a diagnostic marker for ca­rotid artery calcification in patients with renal diseases? *Dento Maxillo Facial Radiol* 2009;38:542-5.
 3. Arys A, Philippart C, Dourov N. Microradiography and light microscopy of mineralization in the pulp of undemineralized human primary molars. *J Oral Pathol Med* 1993;22:49-53.

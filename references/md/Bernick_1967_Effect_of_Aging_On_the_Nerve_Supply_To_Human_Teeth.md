@@ -2,10 +2,7 @@ Effect of Aging On the Nerve Supply To Human Teeth *SOL BERN1CK* *Department of 
 California, Los Angeles, California*
 Calcification of the pulp, diffuse or nodular, is a common occurrence in old teeth. A recent report compares the vascular supply of the pulps of young and old teeth. It shows that 90 percent of teeth from individuals more than 40 years of age have some degree of pulpal calcification, mainly involving the apically located blood vessels.
 Concomitant with the calcification of blood vessels, there is an apparent decrease in the number of demonstrable blood vessels supplying the coronal pulp. Because nerves are associated with the blood vessels in their course throughout the pulp, it becomes of interest to study the effects of aging on the nerves and their termination in the pulps of old teeth.
-**
-## **Materials and Methods**
-
-**
+** **
 As was indicated in a previous study by Bernick 150 upper and lower, noncarious, erupted teeth, obtained from males and fe­males 40 to 70 years of age, were used in this study. Extracted teeth were collected from individuals undergoing either periodontal treatment or denture replacement. The specimens were composed from the follow­ing age groups: *Age In Years* 40-49 50-59 60-69 70-
 In addition, 30 noncarious teeth, removed for orthodontic reasons from individuals less than 20 years of age, were used as controls.
 Immediately after extraction, the teeth were fixed in a formal-alcohol-acetic acid solution mixture. They were then decalcified in 10 percent nitric acid in 10 percent for-
@@ -16,8 +13,6 @@ malin solution. After decalcification, the specimens were washed in saturated li
 Alternate cut sections, 20 thick, were stained by Verhoeffs iron hematoxylin stain; periodic acid-Schiff (PAS) and hema­toxylin, and
 Pearson's silver gelatin impreg­nation method.
 To differentiate between collagenous ele­ments and nerve fibers, pepsin hydrolysis was used. After the pepsin hydrolysis, the specimens were prepared for nitrocellulose embedding in the manner described. Thick sections (100 to 200/z) were stained with Verhoeffs iron hematoxylin stain or by Pearson's silver gelatin impregnation method.
- ## **Results**
-
 Calcification of the pulp occurred in more than 90 percent of all the teeth obtained from individuals more than 40 years old. The pulpal tissue in the apical third of the root was more frequently involved by the calcification process than the coronal por­tion. During the process of calcification, isolated regions in the endoneurium and perineurium of nerve fibers became miner­alized (Fig. 1). With further impregnation, the entire endoneural or perineural connec­tive tissue, or both tissues, became fully mineralized and appeared as a calcified ring around the nerve fibers (Fig. 2). The calcifi­cation process was not limited to the connec­tive tissue sheaths of the nerves but ex­tended to involve the nerve proper. This event led to the obliteration of the majority of nerve bundles in the root portion of the pulp (Fig. 3). The effects of advanced calci­fication of the pulp from an aged tooth can
 FiG. 1 --- Section of the pulp in the region of the apical third of the root of a premolar from a 50-year-old individual. There are isolated regions of calcification in the perineurium and endoneurium of nerve fasciculi and individual fihe- t\>-Blood vessels;\* ftkherve fasciculus; C-calcifying mass. (VerhoeflPs iron hema­toxylin stain; orig.
 mag. X 150).
@@ -26,13 +21,7 @@ Exo. 3.---Section of the pulp in the region of the apical third of the root of a
 mag. X l?0.)
 Fio, 4---Section ot the pulp in the region of the apical third of the root of a molar tooth from a 60-year-old individual. The calcified mass has obliterated all but one demonstrable nerve fasciculus. B-Blood vessel; C-calcifying mass. (Vethoefi's iron hematoxylin stain; orig.
 mag. X 50) tained caldified masses. Another example of the effect of calcification on the peripheral distribution of nerves in the coronal portion of the pulp is illustrated (Fig. 8). In this section, multiple loci of calcification appear to fill the pulpal space. Many of the calcified masses appeared to be associated with nerve fasiculi or individual fibers, or both. Here, also, there was a decrease jin demonstrable nerves in the pulpo-odontoblastic zone.
-
-The nerves that persisted in the pulps of old teeth, usually demonstrat
-acteristics of nerve degeneration such as fragmentation, beading, and reticulation (Fig. 9). Nerve fibers in young teeth ap­peared as intact tubular fibrils (Fig. 10),
-**
-## **Discussion**
-
-**
+The nerves that persisted in the pulps of old teeth, usually demonstrat acteristics of nerve degeneration such as fragmentation, beading, and reticulation (Fig. 9). Nerve fibers in young teeth ap­peared as intact tubular fibrils (Fig. 10), ** **
 One of the most conspicuous changes in teeth observed with advancing age is calcifi­cation of the pulp. Hill reports that 90 per­cent of the pulps from individuals more than 50 years old exhibited calcification.
  In the present study, the percent of incidence was
 FiG, 5,---A thick section of the coronal portion of the pulp from a molar tooth from a teenage individual. The pulpal nerve: divides into cuspal nerves, and there is formation of a subodonto­blastic network.

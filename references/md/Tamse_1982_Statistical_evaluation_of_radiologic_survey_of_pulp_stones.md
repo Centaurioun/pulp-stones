@@ -9,10 +9,6 @@ MATERIALS
 Full-mouth radiographic surveys and bitewing radiographs of 150 female patients and 150 male patients, aged 20 to 40 years, were chosen at random from the files of Tel Aviv University School of Dental Medicine.
 Medical examination of the patients was not contributory. A total of 1,380 mandibular premolars and molars (679 in female patients, 701 in male patients) were selected for evaluation. (It was assumed that with the bisecting angle technique pulp stone detection would be easier for mandibular maxil­lary teeth.) The condition of the crown was evaluated radiographically and recorded either as intact, carious, or restored.
 The radiographic examination fo­cused solely on the pulp chambers, using an X-ray viewer and magnifying glass. Pulp stones were recorded only when a definitive radiopaque mass could be seen in the pulp chamber.
-
-## **Results**
-
-
 Distribution of the pulp, according to condition and location of the teeth and the sex of the patient, is summa­rized in Table 1.
 Of the 1,380 teeth examined, 20.7% were found to contain pulp stones.
 Pulp stones were found in 24.7% of the 679 teeth in the female group (Table 2) and 16.9% of the 701 teeth in the male group (Table 3).
@@ -20,7 +16,6 @@ Results were evaluated by Chi­square analysis described by Spiegel.
 The number of pulp stones found in the female group was statistically higher than the number in the male group (P\<.0001). In addition, as shown in Tables 2 and 3, teeth 36 and 46 in both female and male groups showed a higher percentage of pulp stones.
 The sum of Chi square and *P* values for all teeth is indicated in Table 4. No significant difference was found between the presence of pulp stones and the condition of the crown of the tooth (intact, carious, or restored).
 When periapical radiographs were compared with bitewing radiographs for usefulness in diagnosing pulp stones in the pulp chamber, differences were found for only 14 of the 1,380 teeth evaluated.
-
 Table 1 *istribution of the pulp stones according to condition and location of the teeth and the sex of the patient.
 Tooth
 Location intacı
@@ -36,13 +31,7 @@ Right second premolar
 Right first molar
 Total
 Table 2 Percentage of pulp stones in the six teeth and crown conditions in the female group.
-
 Table 3 * Percentage of pulp stones in the six teeth and crown conditions in the male group.
-
-
-## **Discussion**
-
-
 As pulp stones can be disclosed clinically only with dental radiogra­phy, our statistical evaluation was based on radiographic survey. We thought the stones would be better seen using bitewing radiographs rath­er than periapical radiographs because the central beam in the bitewing radio­graphs is perpendicular to the long axis of the tooth, whereas distortion occurs in the bisecting technique. However, resultsindicated differences in only 14 of the 1,380 teeth evalu­ated.
 Since 1933 when Stafne and Szabo reported that pulp stones are more common in females than in males, no other studies regarding this subject have been published in the periodic literature or in the dental textbooks. The results of the current study statis­tically confirm those findings.
 The group of teeth examined in our study included mandibular premolars and first molars; the statistical signifi­cance *(P \<* .00004 for tooth no. 36; *P \<* .0031 for tooth 46; *P \<* .0001 for the total number of teeth represented by both groups, males and females) assures that this tendency exists in other teeth as well. It may, therefore, be postulated that the aforementioned findings are a manifestation of the hormonal differences between the sexes; however, this has yet to be proved.
@@ -54,9 +43,7 @@ SUMMARY
 Full-mouth radiographic surveys and bitewing radiographs of 150 male and 150 female patients aged 20 to 40 years were evaluated for the presence of pulp stones in the pulp chambers of the mandibular premolars and molars. Results indicated that of the 1,380 teeth examined, 20.7% contained pulp stones. Significantly more pulp stones were found in female patients (24.7%) than in male patients (16.9%) *(P \<* .0001).
 This difference was more significant for molars: mandibular left first molar (P \< .00004) and mandib­ular right first molar (P\<.0031).
 There were significantly more pulp stones in the mandibular molars than in the premolars in both groups, but no significant difference was found in the prevalence for pulp stones among the three recorded conditions of the crown. Comparison of periapical and bitewing radiographs showed no sig­nificant difference in the diagnosis of pulp stones.
-**
-## **References**
-** 1. Shafer, W.G.; Hine, M.K.; and Levy, ```{=html} <!-- --``
+** ** 1. Shafer, W.G.; Hine, M.K.; and Levy, ```{=html} <!-- --``
 B. M. A textbook of ora) pathology, ed 2. delphia, W. B. Saunders Co, 1963, p 265.
 ```{=html} <!-- --`` 2. Mjor, I.A., and Pindborg, J.J. Histology of the human tooth.
  Copenhagen, Munksgaard, 1973, pp 61-62.

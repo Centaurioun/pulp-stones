@@ -1,17 +1,11 @@
 DOI: <<http://dx.doi.Org/10.17214/qaziaot.427182>2>2>2>2>2>2>2>2>2> Özgün araştırma makalesi
 Agresif periodontitis teşhisi konulan hastalarda pulpa taşı varlığının radyografik olarak değerlendirilmesi
-Zeliha Uğur Aydın &copy;,\* Sevim Koşumcu, Gülbahar Ustaoğlu, Seval
-
-ÖZET [Amaç:]{.smallcaps} Bu çalışmanın amacı agresif periodontitis (AP) ile pulpa taşı arasındaki ilişkinin radyografik olarak araştırıl­masıdır.
+Zeliha Uğur Aydın &copy;,\* Sevim Koşumcu, Gülbahar Ustaoğlu, Seval ÖZET [Amaç:]{.smallcaps} Bu çalışmanın amacı agresif periodontitis (AP) ile pulpa taşı arasındaki ilişkinin radyografik olarak araştırıl­masıdır.
 [Gereç ve Yöntem:]{.smallcaps} Çalışmaya AP grubunda 116 bireye (67 kadın ve 49 erkek; yaş ortalaması 26.2 ± 5.3) ve kontrol grubunda 127 periodontal olarak sağlıklı bireye (72 kadın, 55 erkek; yaş ortalaması 29.8 ± 3.6) ait toplam 243 pano­ramik radyograf dahil edildi. Maksiller ve mandibular 1. ve 2. premolar dişler ile 1. ve 2. molar dişlerdeki pulpa taşı varlığı tek bir gözlemci tarafından değerlendirildi.
 Değer­lendirme sonucunda elde edilen veriler ki-kare testi kulla­nılarak analiz edildi.
 [Bulgular:]{.smallcaps} AP grubunda, hasta bazında pulpa taşı görülme sıklığı (29/116 birey; %25) kontrol grubuna göre (12/127 birey; %9.4) anlamlı derecede fazla bulundu (p\<0.05). Diş bazında, pulpa taşı görülme insidansı AP grubundaki mo­lar dişlerde (60/251; %23.9) ve premolar dişlerde (10/344; %2.9) kontrol grubundaki molar dişlere (11/457; %2.4) ve premolar dişlere (2/499; %0.4) göre anlamlı derecede daha fazla bulundu (p\<0.05). Her iki grupta da cinsiyete göre pulpa taşı görülme sıklığında anlamlı fark bulunmadı (p\>0.05).
 [Sonuç:]{.smallcaps} Bu çalışmanın sınırları dahilinde, Ap'ye sahip bi­reylerde pulpa taşı görülme sıklığı sağlıklı periodontal dokuya sahip bireylere göre daha yüksek bulundu. Klinik açıdan, Ap'li bireylerde endodontik tedavide kök kanal­larına erişimde güçlük oluşturma riski taşıyan pulpa taşı varlığı kapsamlı şekilde değerlendirilmelidir.
 Anahtar kelimeler: Agresif periodontitis, pulpa taşı, radyografi.
-
-## **Abstract**
-
-
 **GİRİŞ**
 Pulpa ile periodontal doku apikal, lateral veya aksesuar kanallar aracılığı ile etkileşim halindedir. Bu nedenle bu iki dokudan biri üzerindeki patoloji bir diğerini etkileyebilme potansiyeline sahiptir. Pulpa ve periodontal dokular arasındaki ilişki birçok araştırmanın ana konusu olmuştur. insanlarda ve deneysel hayvan modellerinde yapılan çalışmalar, periodontal patolojinin pulpa üzerinde değişik derecelerde etkilere neden olabileceğini göstermiştir.
 Yapılan çalışmalarda periodontal hastalığın pulpal fibrozisi ve intrapulpal mineralizasyonu artırdığı ortaya konmuştur.
@@ -26,7 +20,6 @@ Bu çalışmanın amacı Ap'ye sahip bireylerde ve periodontal olarak sağlıkl�
 Gereç ve Yöntem
 Bu retrospektif araştırmanın tasarımı yerel etik kurul tarafından onaylandı (2018/184).
 Grupların oluşturulması Çalışmaya Bolu Abant İzzet Baysal Üniversitesi Diş Hekimliği Fakültesi
-
 SS: standart sapma, ort.: aritmetik ortalama
 Periodontoloji Anabilim Dalına ait hastaların anamnez ve periodontal klinik parametre kayıtları (sondlamada kanama, plak indeks, gingival indeks, cep derinliği ve klinik ataçman seviyesi) ve radyografiler incelenerek Amerikan Periodontoloji Akademisinin 1999 yılında yayınladığı sınıflandırma esas alınarak, AP ve periodontal olarak sağlıklı teşhisi konulmuş hastalar ile çalışma grupları oluşturuldu.
 Bu sınıflamaya göre; periodontal olarak sağlıklı grup; \<2 gingival indeks, \<3 mm sondlama cep derinliği olan ve interproksimal ataşman kaybı bulunmayan bireylerden oluşturuldu. AP grubu; 1. molar ve kesiciler dışında, en fazla iki dişinde interproksimal ataçman kaybı olan lokalize Ap'ye sahip ve 1. molar ve kesiciler dışında en az üç daimi dişinde interproksimal ataçman kaybı olan generalize Ap'ye sahip bireylerden oluşturuldu. Yeterli görüntü kalitesine sahip olmayan panoramik radyograflar, anamnezinde pulpa taşı oluşumuna neden olabilecek sistemik rahatsızlığı bulunan bireyler (hiperkalsemi, gut, kardiyovasküler hastalık, vb.) ve çürük, dolgu, kron restorasyonu gibi pulpa odasının radyografik olarak değerlendirilmesine imkan vermeyen duruma sahip dişler çalışmaya dahil edilmedi. Hastalara ait tanımlayıcı periodontal klinik parametreler Tablo Tde yer almaktadır.
@@ -89,9 +82,7 @@ Kaynaklar 1. Wan L, Lu HB, Xuan DY, Yan YX, Zhang JC. Histological changes withi
 32. Kannan S, Kannepady SK, Muthu K, Jeevan MB, Thapasum A. Radiographic assessment of the prevalence of pulp stones in Malaysians. J Endod 2015;41:333-7.
 33. Ranjitkar S, Taylor JA, Townsend GC. A radiographic assessment of the prevalence of pulp stones in Australians. Aust Dent J 2002;47:36- 40.
 34. Uslu O, Akcam MO, Evirgen S, Cebeci I. Prevalence of dental anomalies in various malocclusions. Am J Orthod Dentofacial Orthop 2009;135:328-35.
-
 35.  Şener S, Cobankara FK, Akgunlu F. Calcifications of the pulp chamber: prevalence and implicated factors. Clin Oral Investig 2009;13:209-15.
 36.  Sisman Y, Aktan AM, Tarim-Ertas E, Ciftci ME, Sekerci AE. The prevalence of pulp stones in a Turkish population. A radiographic survey. Med Oral Patol Oral Cir Bucal 2012;17:e212-7.
-
 37.  al-Hadi Hamasha A, Darwazeh A. Prevalence of pulp stones in Jordanian adults. Oral Surg Oral Med Oral Pathol Oral Radiol Endod 1998;86:730-2.
 38.  Fatemi K, Disfani R, Zare R, Moeintaghavi A, Ali SA, Boostani HR. Prevalence of pulp stones in a group of Iranian population. Indian J Dent Res 2013;24:596-9.

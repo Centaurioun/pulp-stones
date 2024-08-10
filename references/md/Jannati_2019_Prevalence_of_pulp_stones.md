@@ -1,13 +1,7 @@
 Received: 16 March 2018 \| Accepted: 7 November 2018 DOI: 10.1111/jebm.l2331
 ARTICLE
 Prevalence of pulp stones: A systematic review and meta-analysis
-RezaJannati I Mahdi Afshari I Mahmood Moosazadeh I
- | Correspondence | **Methods:** Electronic databanks such as | | | PubMed, Scopus, Science direct, Cochrane, and | | Mahmood | also Google scholar motor engine were | | Moosazadeh, Health | searched by 2 researchers using related | | Science Research | keywords. The het­erogeneity between the | | Center, Addiction | ## **Results**
-
- 1. I
-## **Introduction**
-
-
+RezaJannati I Mahdi Afshari I Mahmood Moosazadeh I  | Correspondence | **Methods:** Electronic databanks such as | | | PubMed, Scopus, Science direct, Cochrane, and | | Mahmood | also Google scholar motor engine were | | Moosazadeh, Health | searched by 2 researchers using related | | Science Research | keywords. The het­erogeneity between the | | Center, Addiction | ## **Results**  1. I
 Pulp stone is a calcified mass establishing within healthy or diseased teeth. It may appear in the coronal or root portion of the pulp freely, adherent or embedded into the dentin. The stones have different sizes, and those under 200 microns are not visible by routine radiographical procedures.
 Several factors have been reported for pulp stones including age, mis-perfusion of the pulp, genetic background and prolonged stimula­tors such as dental decay or deep dental filling. Pulp necrosis was often revealed following trauma but sometimes is observed after orthodon­tic therapy. In general, pulp stone was considered as a part of ageing particularly in the elderly. However, it can develop during systemic or genetic diseases.
 Most researchers believe that pulp stones were developed during ageing.
@@ -17,9 +11,6 @@ Based on our initial search, several studies have been carried out regarding the
 (Ç) 2018 Chinese Cochrane Center, West China Hospital of Sichuan
 University and John Wiley & Sons Australia, Ltd wileyonlinelibrary.com/journal/jebm I 1
 Wl LEY 2. I
-## **Materials and Methods**
-
-
 This study was conducted according to a predesigned protocol based on the PRISMA checklist The protocol was registered in the PROS­PERO (CRD42017071651)(6).
 3. I SEARCH STRATEGY
 Electronic databanks such as PubMed, Scopus, Science direct, Cochrane, and also Google scholar motor engine were searched by 2 researchers up to July 10,2017 using the following keywords: "Dental Pulp Stone," "Pulp
@@ -35,9 +26,6 @@ Study title, the name of first author, date and place of the study, type of the 
 8. I STATISTICAL ANALYSIS
 Data were analysed using Stata version 14. The heterogeneity of the results of the primary studies was assessed based on Cochrane and / indices considering *P \<* 0.1. The degree of heterogeneity was clas­sified based on Higgins criteria. According to the significant hetero­geneity, random effect model was applied for meta-analysis assuming that the primary studies are random samples of a larger population. Meta-regression models were designed to investigate the role of het­erogeneity factors. Point and pooled prevalences shown by forest plots. The role of each primary geneity was assessed during sensitivity analysis. checked using the Eggers test.
 9. I
-## **Results**
-
-
 During a comprehensive search, 952 studies were identified. After a sequential screening (duplicate exclusion, review of titles, abstracts and full texts), 5 case-control studies, 1 review literature and 8 studies due to not reporting prevalence were excluded. The remaining 16 papers' were quality assessed all of which had high to moderate quality scores and were considered eligible for meta­analysis (Figure 1 and Table 1).
 All of the finally selected articles were cross-sectional, one of which was conducted in Australia, 2 were conducted in India, 4 studies were carried out in Iran, 1 in Iraq, 1 in Malaysia, 1 in Nigeria, 1 in Saudi
 Ara­bia and 5 studies were conducted in Turkey. All of these studies were published during 2002-2015.
@@ -52,15 +40,11 @@ Additional records identified\ through other sources\ (n = 18) \ 15 Üj
 Studies included in\ quantitative synthesis\ (meta-analysis)\ (n =16) **FIG U R E 1** Flowchart of study selection conducted by Sisman among 303 Turkish women. Using random effect model *(I:* 99.1%, Q: 1616.35, *P \<* 0.001), the total prevalence (95% confidence interval) of pulp stone among women was estimated as of 39.23% (28.73-49.73) (Figure 2C).
 Prevalence of pulp stone based on the number of investigated teeth was reported in 15 primary studies among 193 687 teeth. These esti­mates varied from 2.1% in Turkal study conducted among 96 240 teeth to 27.8% reported by Colak among 12 928 teeth in Turkey. Using ran­dom effect model because of significant heterogeneity *(I:* 99.8%, Q: 7150.45, *P \<* 0.001), pulp stone was observed in 9.57% (95% confi­dence interval) of the samples (Figure 2D).
 10. I
-## **Discussion**
-
-
 Our study estimated the global prevalence of pulp stones based on genders. Combining the results of studies carried out among 14 093 subjects, the total prevalence of pulp stone was estimated as of 36.5%.
 Minimum and maximum rates were observed in India (12%) and Turkey (63.6%), respectively. Different prevalences have been reported in other countries as well as in different regions in each country. The type of diagnostic methods and study samples can be responsible for these variations. For example, such studies did not recruit eroded or repaired teeth samples.
 Our study also estimated the prevalence of pulp stones among men and women. Just limited information was extracted from the primary studies in term of other factors such as age, background diseases, type of tooth and jaw. Therefore, subgroup analysis was not performed based on such variables. However, these issues were briefly mentioned in the results.
 More than half of the primary studies reported higher prevalences of pulp stones among women.''' That was the case for the total estimate. Sener reported that higher frequency of bruxism among women is responsible for the higher rate of pulp stones.
-Studies conducted by Hekmatian, Kazemizadeh, Javadzadeh, and
- **FIG U R E 2** Prevalence of pulp stones by meta-analysis. A, Forest plot for point and pooled prevalence of pulp stones with 95% confidence interval. B, Point and pooled prevalence of pulp stones among men. C,
+Studies conducted by Hekmatian, Kazemizadeh, Javadzadeh, and  **FIG U R E 2** Prevalence of pulp stones by meta-analysis. A, Forest plot for point and pooled prevalence of pulp stones with 95% confidence interval. B, Point and pooled prevalence of pulp stones among men. C,
 Point and pooled prevalence of pulp stones among women. D, Point and pooled prevalence of pulp stones per studied teeth
 Several studies showed that pulp stone is more common in nonin-
 Pulp stones are more common in molar teeth compared to premo- tact teeth compared to the whole ones.'' Pulp calcification occurs in nonrepaired decayed teeth indicating that chronic pulp stimulation can be a reason for developing pulp stones. Moreover, an association between periodontal diseases and pulp calcification has been observed by other researchers. On the other hand, the combination of peri­odontal diseases and pulp stimulation increases the incidence of pulp degeneration and inflammation.

@@ -1,5 +1,4 @@
-International Journal of Nanomedicine
- blood and blood products. These nanoparticles could produce biogenic carbonate apatite on their cell envelope at all growth phases, which resulted in white biofilm and mineral aggre­gates closely resembling those found in tissue calcification in the human body. CNPs are capable of producing nucleate hydroxyapatite; thus, they have been heralded as one potential etiological factor of pathological calcification, such as kidney stones or kidney cyst, gall stones, atherosclerosis, and dental calculus in periodontitis. As the lacking of sat­isfactory 16S rRNA sequence, the controversy exists on the bacteria state on the so-called 'nanobacteria', so CNPs best describes the agent.
+International Journal of Nanomedicine  blood and blood products. These nanoparticles could produce biogenic carbonate apatite on their cell envelope at all growth phases, which resulted in white biofilm and mineral aggre­gates closely resembling those found in tissue calcification in the human body. CNPs are capable of producing nucleate hydroxyapatite; thus, they have been heralded as one potential etiological factor of pathological calcification, such as kidney stones or kidney cyst, gall stones, atherosclerosis, and dental calculus in periodontitis. As the lacking of sat­isfactory 16S rRNA sequence, the controversy exists on the bacteria state on the so-called 'nanobacteria', so CNPs best describes the agent.
 Pulp stones are the characteristic manifestation of physiological or pathological calcification of the human body reflected in the dental pulp tissue. It could be hypothesized that CNPs are involved in the calcification of the dental pulp tissue.
 Materials and methods
 Collection of pulp stones
@@ -35,10 +34,6 @@ By IHS, the harvested cultured particles exhibited a clearly visible yellow or b
 IIFS (Fig­ure 4B). The same view under the light microscope is shown in
 Figure 4b. In the merged image under fluorescence and light microscope (Figure 4B + b), the thin arrow represents positive signals, and those represented by the thick arrow show the negative control. After von
 Kossa staining, the particles were colored black or brown, and their surround­ing calcifying crust could be distinguished (Figure 4C). TEM image of the CNPs at 20,000x magnification, show­ing as 200-400 nm spherical particles (Figure 4D), and the topographic features on chemical composition of CNPs, were identified with calcium and phosphate peaks by EDX (Figure 4E).
-
-## **Discussion**
-
-
 CNPs have spurred a major controversy in modern microbiol­ogy. Ambiguity of bacteriologic evidence for CNPs has led to various hypotheses of the nature and origin of CNPs, such as those of primordial life forms and those of inert mineral fetuin complexes.,, However, evidence for a significant role of CNPs in human biology has been accumulating.
 CNPs were first identified in human kidney stones. Subsequently, a rat model of CNPs-induced kidney stones was successfully established. Since then, the significance of CNPs had extended substantially beyond kidney stones. Now, they are believed to be implicated in a variety of pathological calcifications in the human body.
 Ciftcioglu et al suggested observation of mineralized fibers and numerous small lobular on the teeth with pulp stones, and if being cultured with nanobacterias (CNPs), revealed voluminous mineral formation, resembling dental pulp stones.
@@ -55,8 +50,6 @@ Interestingly, all these particles always appeared \~24 h later in subcultures t
 In conclusion, this study has revealed the prevalence of CNPs in human dental pulp stones. The findings raised the possibility that CNPs might be implicated in the formation or development of dental pulp stones.
 Further studies are required to test whether CNPs are the causative agents of pulp stones or are simply a marker of the pathologic state.
 These investigations might lead to novel approaches for prevent­ing or treating pulp stones and consequentially facilitating successful root canal therapy.
-
-## **References**
  1. Ranjitkar S, Taylor JA, Townsend GC. A radiographic assessment of the prevalence of pulp stones in Australians. *Aust Dent J.* 2002;47(l): 36-40.
 2. al-Hadi Hamasha A, Darwazeh A. Prevalence of pulp stones in Jordanian adults. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod.* 1998; 86(6):730-732.
 3. Hillmann G, Geurtsen W. Light-microscopical investigation of the distribution of extracellular matrix molecules and calcifications in human dental pulps of various ages. *Cell Tissue Res.* 1997;289(1): 145-154.

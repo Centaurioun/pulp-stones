@@ -12,10 +12,6 @@ Mostafa et al. (4) showed that intrusive and extrusive forces caused odontoblast
 Using the radiorespirometric method, Unsterseher et al. (7) and Hamersky et al. (8) observed that pulp tissue respiration was depressed between 27 to 33% after orthodontic force application.
 Recently McDonald and Pitt Ford (9) demonstrated using the laser Doppler flowmetry that human pulpal blood flow decreased sig­nificantly after continous light-tipping force activation. However Barwick and Ramsay (10) found no pulpal blood flow reduction with laser Doppler flowmetry during and after brief intrusive force application.
 The purpose of this histological study was to investigate the response of the human dental pulp tissue to two different extrusive force applications for 10 and 40 days. In the first test group teeth were extruded by means of a fixed sectional orthodontic appliance. In the second group the extrusive force was applied using !/4-inch 4.5-oz elastics.
-
-## **Materials and Methods**
-
-
 Forty maxillary and mandibulary first premolars from 15 pa­tients between the ages of 15 to 18 scheduled for the extraction before the begining of orthodontic therapy were used in the study. The selected teeth were clinically and radiographically fully de­veloped with mature apices, noncarious, nonrestored, showing no peridontal involvement and no more than superficial attrition. Patient consent was given after they were informed about the study.
 Teeth were divided into two groups. In group 1, 20 teeth of 10 patients were extruded with the use of a fixed sectional orthodontic appliance.
 The brackets were bonded to the mandibular or maxil­lary first premolars and first molars. A molar band with a buccal tube cemented to the first molar and an 0.016-inch arch wire circled from the molar side was placed between the teeth to extrude the premolars. Bite plates were used to avoid traumatic occlusion and provide space for movement. The recorded extrusive force, by means of a Correx measure, was 75 g at the begining of the study. No other force arrangement and recordings were made during the test periods. Ten teeth were extracted at 10 days and the rest of the teeth at 40 days.
@@ -35,10 +31,7 @@ Hard Tissue Response 1. No additional rim of reparative dentin.
 2. Additional reparative dentin formation.
 3. None or a few small pulp stones in the pulp tissue.
 4. Several and large pulp stones in the pulp tissue ## **Results**
-
-
 Histological findings of the study are summarized in Table 1.
-
 Group 1: Pulp Reactions to Fixed Sectional Orthodontic\ Appliances
 At 10 days all 10 pulps showed no inflammatory response (Fig.
 1) . There were only a few mononuclear cell infiltrations into zone where odontoblast aspiration was seen in 4 of 10 cases (Fig.
@@ -51,10 +44,6 @@ Numerous odontoblast aspirations into the dentin tubules and a few mononuclear c
 FlG 4. Tooth extruded with elastics for 10 days. Pulp has a normal appearance with no signs of inflammation. (Original magnification X10, hematoxylin & eosin.)
 At 40 days there was no infiltration of inflammatory cells, no soft tissue changes, and no reparative dentin deposition in any of the cases (Fig. 5). Three teeth exhibited pulp stone formations.
 FlG 5. Tooth extruded with elastics for 40 days. Pulp is normal and no sign of inflammation is seen. (Original magnification x10, hema­toxylin and eosin.)
-
-## **Discussion**
-
-
 According to the results of the present study none of the teeth in the groups showed any inflammatory reactions at the test periods. Seven of 20 teeth from the sectional appliance group and 2 of 20 teeth from the elastics group exhibited odontoblast aspiration into the dentin tubules in the serial sections (22.5% of all teeth). No other soft tissue changes were observed in this study. Five teeth from the elastics group and two teeth from the fixed sectional appliance group showed several large pulp stones in the serial sections (17.5 of all teeth).
 Histological data of the study revealed first that the extrusive force application for 10 and 40 days using a fixed sectional apparatus with a initial force of 75 g caused histologically no major pathological changes to the pulp tissue. Second, an extrusive force by means of a 4.5-oz elastisc for 10 and 40 days was also well tolerated by the human pulp tissue.
 The orthodontic force applications may cause different pulpal reactions according to the maturation of the root formation (2, 4, 8). The teeth selected in this study were clinically and radiograph­ically fully developed with mature apices.
@@ -74,9 +63,7 @@ Istanbul, Turkey. Dr. Cox is a professor, Departments of Operative
 Dentistry and Biomaterials, School of Dentistry, University of Alabama at Birmingham, Birmingham, Ala­bama. Address requests for reprints to Dr.
 Rüstem Kemal Sübay, Department of Endodontics, School of Dentistry,
 University of Istanbul, Capa, Istanbul 34390, Turkey.
-**
-## **References**
-** 1. Profitt WR, Fields HW. Contemporary orthodontics. St. Louis: Mosby- Year Book, 1993:266-81.
+** ** 1. Profitt WR, Fields HW. Contemporary orthodontics. St. Louis: Mosby- Year Book, 1993:266-81.
 2. Butcher EO, Taylor AC. The effects of denervation and ischemia upon the teeth of the monkey. J Dent Res 1951 ;30:265-75.
 3. Stenvik A, Mjör IA. Pulp and dentine reaction to experimental tooth intrusion. A histologic study of the initial changes. Am J Orthod 1970;57:370- 85.
 4. Mostafa YA, Iskander KG, El-Mangoury NH. Iatrogenic pulpal reac­tions to orthodontic extrusion. Am J Orthod Dentofac Orthop 1991 ;99: 30-4.

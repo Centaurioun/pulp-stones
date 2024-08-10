@@ -2,32 +2,18 @@ International Endodontic Journal H doi:10.1111/j.l365-2591.2011.01905.x
 Pulp pathosis in inlayed teeth of the ancient Mayas: a microcomputed tomography study
 M. A. Versiani, M. D. Sousa-Neto & J. D. Pecora
 Department of Restorative Dentistry, Dental School of Ribeirao Preto,
-University of Sao Paulo (FORP-USP), Ribeirao Preto, SP, Brazil
-
-## **Abstract**
-
- **Versiani MA, Sousa-Neto MD, Pecora JD.** Pulp pathosis in inlayed teeth of the ancient Mayas: a microcomputed tomo­graphy study.
+University of Sao Paulo (FORP-USP), Ribeirao Preto, SP, Brazil  **Versiani MA, Sousa-Neto MD, Pecora JD.** Pulp pathosis in inlayed teeth of the ancient Mayas: a microcomputed tomo­graphy study.
 *International Endodontic Journal,* **44,** 1000-1004, 2011\.
 **Aim** To evaluate three-dimensionally, using micro­computed tomography (pCT), the anatomical relation­ship between the cavity prepared to hold the inlay stone and the pulp chamber in the teeth of the ancient Maya.
 **Methodology** Six well-preserved teeth from Maya corpses found in an archaeological site in Guatemala (approximately 1600 year old) were selected and scanned using a high-resolution pCT system (SkyScan 1174v2;
 SkyScan N.V., Kontich, Belgium). The sample comprised six maxillary teeth: two canines, one premolar, two central incisors and one lateral incisor. All teeth had one or two inlay stones on the buccal surface of the crown. Each specimen was scanned at an isotropic resolution of 22.5 pm, a rotational step of 0.70°, a rotational angle of 180° and a 3.1-s exposure time, using a 1-mm-thick aluminium filter. Images of each specimen were reconstructed from apex to the crown with dedicated software (NRecon v 1.6.1.5) in approximately 450 slices. CTan vl.ll and
 CT Vol v2.1 were used for three-dimensional visualization and qualitative analysis of the external and internal anat­omy of the teeth.
-## **Results**
  The tooth modification in all samples was classified as type
 El (one stone on the buccal surface of the crown) or E2 (two stones on the buccal surface of the crown). In the canine teeth, the cavities created to insert the inlay stone did not reach the pulp chamber.
 Conversely, in the maxillary incisors, the cavities clearly perforated the pulp chamber resulting in mas­sive internal inflammatory resorption or partial calci­fication of the pulp cavity. In the premolar tooth, a small perforation of the pulp chamber under the buccal cusp, without morphological alteration of the intrara- dicular dentine, was observed.
-**
-**
-## **Conclusions**
-
-s**
-** Microcomputed tomography analysis of teeth of the ancient Maya civilization showed that the inlay cavities cut reached the pulp chamber in the maxillary incisors and premolar teeth, with the potential to cause pulp and periapical disease.
+** ** s** ** Microcomputed tomography analysis of teeth of the ancient Maya civilization showed that the inlay cavities cut reached the pulp chamber in the maxillary incisors and premolar teeth, with the potential to cause pulp and periapical disease.
 **Keywords:** dental modification, dystrophic calcifica­tion, internal resorption, microcomputed tomography, root canal anatomy.
 *Received 17 March 2011, accepted 14 May 2011*
-
-## **Introduction**
-
-
 Evidence of body modification can be seen in almost every culture throughout history. Some of the most common forms of body modification include tattooing, body piercing, scarification, the binding of different
 Correspondence: Prof. Dr. Manoel D. Sousa Neto, Rua Celia de Oliveira
 Meirelles 350, CEP 14024-070 Ribeirao Preto, SP, Brasil (Tel./Fax: +55-16-3603-6783; e-mail: sousanet@forp. usp.br).
@@ -50,10 +36,6 @@ Results
 The sample comprised six maxillary teeth: two canines (samples 1 and 3), one premolar (sample 2), two central incisors (samples 4 and 5) and one lateral incisor (sample 6). Figure 1 shows the three-dimen­sional reconstructions of the internal and external anatomy of all specimens.
 The tooth modification presented in all specimens (column A) was classified as type El (one stone on the buccal surface of the crown), except one lateral incisor (sample 6) that was E2 (two stones on the buccal surface of the crown). In the canine teeth (samples 1 and 3), the cavities made to insert the inlay stone did not reach the pulp chamber (columns C to J). Conversely, in the maxillary incisors (samples 4-6), the cavities clearly perforated the pulp chamber (columns G to J) resulting in massive internal inflammatory resorption (samples 4 and 5, columns C to F) and partial calcification of the pulp cavity (sample 6, columns C to J). In the premolar tooth (sample 2), only a small perforation of the pulp chamber under the buccal cusp (column H), without morphological alter­ation of the underlying dentine (columns C to
 J), was observed.
-
-## **Discussion**
-
-
 Nowadays, white, properly shaped, well-aligned teeth constitute the standard for beauty and are also an indicator of health, hygiene and economic status (Gonzalez *et al.* 2010). Nonetheless, in ancient
 Meso­american civilizations, nontherapeutic tooth modifica­tion was a distinguishing mark of high status (Romero
 Pulp disease in Mayas teeth *Versiani et al.* **Figure 1** Three-dimensional reconstructions of the internal and external anatomy of six maxillary Mayas teeth: two right canines (samples 1 and 3), one right first premolar (sample 2), two left central incisors (sample 4 and 5) and one right lateral incisor (sample 6).
@@ -77,16 +59,8 @@ Walton 2009). Ultimately, as the canal was left untreated, internal resorption c
 Degenerative changes to the pulp such as pulp calcification or pulp atrophy/fibrosis are related to ageing or sublethal injury, resulting in chronic irrita­tion to the pulp (Levin *et al.* 2009). This pathologic calcification is defined as an abnormal tissue deposition of calcium salts, together with smaller amounts of iron, magnesium and other mineral salts and consists in two forms. When the deposition occurs in otherwise normal tissues, it is known as metastatic calcification, and it
 Pulp disease in Mayas teeth *Versiani et al.* almost always results from hypercalcaemia secondary to some disturbance in calcium metabolism. In con­trast, the deposition of calcium salts locally in dying tissues is known as dystrophic calcification; it occurs despite normal serum levels of calcium and in the absence of derangements in calcium metabolism. Dys­trophic calcification is encountered in areas of necrosis, whether they are of coagulative, caseous or liquefactive type, and in foci of enzymatic necrosis of fat (Robbins *et al.* 2010).
 In the present study, extensive pathologic calcifica­tion was observed in the middle and apical thirds of the root canal of sample 6 (maxillary lateral incisor). In this case, one of the cavities made for the insertion of inlay had reached the pulp tissue. As a reaction to tissue damage in a chronically inflamed pulp, thrombi in blood vessels and collagen sheaths around vessel walls have been considered as possible sites for the beginning of dystrophic calcifications. As irritation increased, the amount of calcification also increased, leading to partial obliteration of the root canal (Torabinejad & Walton 2009).
-
-**
-## **Conclusions**
-
-s**
-
+** s**
 Intentional modifications of human teeth hold anthro­pological and social significance. Their study helps to understand past and present human behaviour from a geographic, cultural, religious and aesthetic perspec­tive. Tomography analysis of teeth of the ancient Maya civilization showed that the inlay cavities cut reached the pulp chamber in the maxillary incisors and premolar teeth, with the potential to cause pulp and periapical disease.
-
-## **References**
-
 Alt KW, Rosing FW, Teschler-Nicola M (1998) Artificial modifications of human teeth. *Dental Anthropology: Funda­mentals, Limits, and Prospects,* 1st edn. New York, NY, USA: Springer-Verlag Wien, pp. 386-415.
 Andreasen IO, Andreasen FM, Andersson L (2007) *Textbook and Color Atlas of Traumatic Injuries to the Teeth,* 4th edn. Oxford, UK: Blackwell
 Munksgaard.

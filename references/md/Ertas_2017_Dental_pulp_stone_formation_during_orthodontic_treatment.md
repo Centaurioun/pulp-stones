@@ -1,25 +1,11 @@
 Original Article
 Dental pulp stone formation during orthodontic\ treatment: A retrospective clinical follow-up study
 E Tarim Ertas, I Veli, M Akin, H Ertas, M Yircali Atici Department of Oral and Maxillofacial Radiology, Department of Orthodontics, Department of Endodontics, Faculty of Dentistry, Izmir Katip Celebi University, Izmir, department of Orthodontics, Faculty of Dentistry,
-Selçuk University, Konya, Turkey
-
-## **Abstract**
-
- **Objective: The** aim of this study was two-fold: (1) To assess the incidence of dental pulp stone formation during orthodontic treatment, and (2) to determine the correlations between the presence of dental pulp stones and age, gender, and dental arches.
-**
-## **Materials and Methods**
-
-:** A sample of 545 patients (334 girls and 211 boys, age range; 12-22 years) who had undergone nonextraction orthodontic treatment were included in this study. 8442 teeth (T1) and 8410 teeth (T2), including the first and second maxillary and mandibular premolars and molars were evaluated from the pre- (T1) and post-treatment (T2) panoramic radiographs of the patients. The Pearson
+Selçuk University, Konya, Turkey  **Objective: The** aim of this study was two-fold: (1) To assess the incidence of dental pulp stone formation during orthodontic treatment, and (2) to determine the correlations between the presence of dental pulp stones and age, gender, and dental arches.
+** :** A sample of 545 patients (334 girls and 211 boys, age range; 12-22 years) who had undergone nonextraction orthodontic treatment were included in this study. 8442 teeth (T1) and 8410 teeth (T2), including the first and second maxillary and mandibular premolars and molars were evaluated from the pre- (T1) and post-treatment (T2) panoramic radiographs of the patients. The Pearson
 Chi-square test was used to investigate the associations between the presence of dental pulp stone, gender, age, tooth type and arches.
-**Results:** Dental pulp stones were detected in 3% of the teeth at pretreatment panoramic radiographs and 5.2% of the teeth at posttreatment panoramic radiographs. Pulp stone prevalence increased pointedly (2.2%) in the pre- and post-treatment radiographs *(P \<* 0.001). Also, there was a significant difference between the age groups (P \< 0.001). In the maxilla, dental pulp stones were found significantly more than that in the mandible at T1 and T2 panoramic radiographs. Maxillary first molars exhibited dental pulp stones the most frequently, followed by the maxillary second molars and mandibular first molars. **
-## **Conclusions**
-
-:** Orthodontic treatment may trigger the formation of dental pulp stones. However, further studies are required to determine the relationship between the pulp stone formation and orthodontic treatment.
+**Results:** Dental pulp stones were detected in 3% of the teeth at pretreatment panoramic radiographs and 5.2% of the teeth at posttreatment panoramic radiographs. Pulp stone prevalence increased pointedly (2.2%) in the pre- and post-treatment radiographs *(P \<* 0.001). Also, there was a significant difference between the age groups (P \< 0.001). In the maxilla, dental pulp stones were found significantly more than that in the mandible at T1 and T2 panoramic radiographs. Maxillary first molars exhibited dental pulp stones the most frequently, followed by the maxillary second molars and mandibular first molars. ** :** Orthodontic treatment may trigger the formation of dental pulp stones. However, further studies are required to determine the relationship between the pulp stone formation and orthodontic treatment.
 **Key words:** Dental pulp stone, incidence, orthodontics, panoramic radiography **Date of Acceptance:** 21-Jun-2015
-
-## **Introduction**
-
-
 Dental pulp is an unmineralized living tissue survival of which depends on the continuous blood flow. Changes in blood flow or vascular tissue pressure can affect the health of the dental pulp. Dental pulp tissue may form dentin or osteodentin in the reaction to the homeostasis induced either by surgical or chemical stimulation, and the activity of pulp cells regulates the calcification of pulp tissued
 There are two chief morphological forms of pulp calcifications: Discrete pulp stones (denticles, pulp nodules) and diffuse calcificationd
 Pulp stones are calcified bodies **Address for correspondence:**
@@ -30,10 +16,6 @@ E-mail: dteliftarim@yahoo.com in the dental pulps of the teeth, which can be see
 The etiological factors and mechanisms of the formation of pulp stones are vastly unknown, although some factors are considered to stimulate pulpal calcifications, such as degenerative lesions of the pulp, inductive interactions between epithelium and pulp tissue/ increased age/ having other dystrophic soft tissue calcifications (urinary lithiasis, calcified atheromas etc.)/ genetic predisposition/ problems with the blood circulation of the pulp and long-term irritation such as deep caries, restorations and orthodontic tooth movements., Although the currently held clinical view is that pulp stones have no clinical significance, they lead to complications when endodontic therapy is needed. Their large size in pulp chamber may block access to canal orifices and alter the internal anatomy, and attached stones may deflect or engage the tip of exploring instruments, preventing their easy passage down the canal/
 During the orthodontic tooth movement, a complex series of tissue reaction occurs. The response of dental tissues to orthodontic forces are tried to be highlighted by the continuing orthodontic studies/ Orthodontic tooth movement affects alveolar bone and other supporting structures, and also affects dental pulp in a way similar to surgical or chemical stimulation. Studies show that the orthodontic force application may cause pulpal changes like alteration in pulpal respiration rate, pulpal obliteration by secondary dentin formation, internal root resorption, cyst formation, pulpal necrosis and also pulpal calcifications/,
 The relationship between orthodontic force and pulp calcifications have been investigated before/ However, to our best knowledge, there is no published study that investigate the change of the pulp stone incidence in orthodontic patients with retrospective clinical follow-up study. Therefore, the aim of this study was to determine the incidence of pulp stone formation during orthodontic treatment using pre- and post-treatment panoramic radiographs of orthodontic patients and to report the correlations among the presence of pulp stones and age, gender and dental arch.
-
-## **Materials and Methods**
-
-
 For the current retrospective study, a sample of 545 patients who had undergone nonextraction orthodontic treatment in the Department of
 Orthodontics at Selçuk University, Konya, Turkey was selected. There were 334 girls and 211 boys age range; 12-22 years at the beginning of the treatment. The inclusion criteria were the existence of pre-treatment (Tl) and post-treatment (T2) panoramic radiographs and patients without poor quality radiographs (overexposed, underexposed, incorrect patient positioning), any systemic diseases.
 The panoramic radiographs of all patients were obtained as a part of the diagnostic records gathered for comprehensive orthodontic treatment; therefore, they were not unnecessarily subjected to additional radiation. Because this study was retrospective study, Ethics Committee approval was not needed. Also as usual protocol all patients or the parents already signed an informed consent form recording their agreement for radiographic exposure.
@@ -54,17 +36,10 @@ Based on the number of teeth with new pulp stone formation after orthodontic tre
 Taking into account of the number of patients, 74 patients were detected with new pulp stone formation after orthodontic treatment. Of these 74 patients, 29 were males (13.6%) and 45 were females (13.5%). Formation of pulp stone did not change with gender (P~T1~ = 0.551 and P~T2~ = 0.637) \[Table 2\].
 The distribution of patients with dental pulp stones during orthodontic treatment according to age was shown in Tables 3 and 4- At the age of 18-20, 52 (3.1%) teeth were detected with new pulp stone formation and highest new pulp stone formation was observed in this age group. At the age of 12-14, the increase of pulp stone was 20 (1.3%) and the least pulp stone formation was examined in this age group. There was a significant difference between the age groups (P \< 0.001) in tooth size-based comparison \[Table 3\].
 In the maxilla, dental pulp stones were found significantly more than that in the mandible at T1 and T2 panoramic radiographs. There were statistically significant differences between the incidence of dental pulp stone in the maxilla (2.2%) and mandible (2.1%) during the treatment (P \< 0.001) \[Table 5\].
-Maxillary first molars exhibited dental pulp stones the most frequently, followed by the maxillary second molars and mandibular first molars. The distribution of pulp stones was higher in the first molars than the second molars in
- ** PcO.001; NS: Not significant
- \*\*\*P\<0.001; \*P\<0.05 each dental arch. The increase in pulp stone incidence of the premolars were found only 0-0.4% in maxilla and 0-0.2% in mandible and the increase in pulp stone incidence of the molars were found 32-51% in maxilla and 37-43% in mandible with a statistically significant difference (P \< 0.001) \[Table 5\].
+Maxillary first molars exhibited dental pulp stones the most frequently, followed by the maxillary second molars and mandibular first molars. The distribution of pulp stones was higher in the first molars than the second molars in  ** PcO.001; NS: Not significant  \*\*\*P\<0.001; \*P\<0.05 each dental arch. The increase in pulp stone incidence of the premolars were found only 0-0.4% in maxilla and 0-0.2% in mandible and the increase in pulp stone incidence of the molars were found 32-51% in maxilla and 37-43% in mandible with a statistically significant difference (P \< 0.001) \[Table 5\].
 Also, there were no statistically significant differences between the right and the left sides in the maxillary and mandibular arches at T1 and T2 panoramic radiographs \[Table 6\].
 Table 5: Tooth-size based comparison of dental pulp stone orthodontic treatment.
-
  \*\*\*P\<0.001; NS: Not significant
-
-## **Discussion**
-
-
 The prevalence of pulp stone varies from 8% to 90%, depending on the study type, design, and radiographic technique employed. This radiologic study was the first to evaluate the change in dental pulp stone incidence during orthodontic treatment with clinical follow-up.
 There is conflicting literature on the association of the presence of pulp calcification and systemic disturbance. Although Stafne and
 Szabo Edds *et al.* found a significant relation between pulp stones and the presence of arteriosclerosis, osteitis deformans and cardiovascular diseases, Gulsahi *et al.* did not show such a correlation between reported systemic diseases and prevalence of pulp stones. Ilgüy *et al.* investigated the presence of pulp stones among adult insulin-dependent diabetics and nondiabetics, using periapical radiographs and found that Type 1 diabetics had more pulp stones than nondiabetics in first maxillary molars. To eliminate the confliction, patients with any systemic disease were excluded from this study.
@@ -92,8 +67,6 @@ Financial support and sponsorship
 Nil.
 Conflicts of interest
 There are no conflicts of interest.
-
-## **References**
  1. Hargreaves KM, Cohen SR. Pathways of the Pulp. 9 ed. St. Louis: Mosby; 2006.
 2. Shigehara S, Matsuzaka K, Inoue T. Morphohistological change and expression of HSP70, osteopontin and osteocalcin mRNAs in rat dental pulp cells with orthodontic tooth movement. Bull Tokyo Dent Coll 2006;47:1 17-24.
 3. Shafer W, Hine M, Levy B. A Textbook of Oral Pathology. 3 ed.
